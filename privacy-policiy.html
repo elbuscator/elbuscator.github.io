@@ -1,0 +1,293 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidad · elbuscator</title>
+<meta name="description" content="Política de privacidad de las aplicaciones de Héctor Pascual Ortiz (elbuscator).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d1117;
+    --panel:#151b23;
+    --panel-2:#1c232d;
+    --border:#2a323d;
+    --text:#e6edf3;
+    --muted:#8b949e;
+    --blue:#58a6ff;
+    --green:#3fb950;
+    --purple:#bc8cff;
+    --maxw:1140px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:'Inter',sans-serif; font-weight:800; margin:0;}
+  a{color:inherit;}
+  code, .mono{font-family:'JetBrains Mono',monospace;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+
+  header.site{position:sticky; top:0; z-index:50; background:rgba(13,17,23,0.9); backdrop-filter:blur(6px); border-bottom:1px solid var(--border);}
+  header.site .wrap{display:flex; align-items:center; justify-content:space-between; padding:16px 24px;}
+  .brand{font-family:'JetBrains Mono',monospace; font-size:1.15rem; font-weight:700; text-decoration:none; display:flex; align-items:center; gap:8px; color:var(--text);}
+  .brand .bracket{color:var(--blue);}
+  nav.links{display:flex; gap:28px; align-items:center;}
+  nav.links a{text-decoration:none; color:var(--muted); font-size:0.95rem; transition:color .15s ease;}
+  nav.links a:hover{color:var(--text);}
+  .nav-back{border:1px solid var(--border); padding:8px 16px; border-radius:6px; font-size:0.88rem !important;}
+  .nav-back:hover{border-color:var(--blue);}
+  .menu-btn{display:none; background:none; border:1px solid var(--border); color:var(--text); padding:8px 12px; border-radius:6px; font-size:1.1rem;}
+
+  .page-hero{padding:64px 0 48px; border-bottom:1px solid var(--border); background:radial-gradient(ellipse 60% 50% at 50% 0%, rgba(88,166,255,0.10), transparent 70%), var(--bg);}
+  .badge{display:inline-flex; align-items:center; gap:8px; border:1px solid var(--border); background:var(--panel); color:var(--muted); font-size:0.85rem; padding:7px 16px; border-radius:999px; margin-bottom:22px;}
+  .page-hero h1{font-size:clamp(2.2rem, 5vw, 3.2rem); line-height:1.1; margin:0 0 16px;}
+  .page-hero p.lead{max-width:640px; color:var(--muted); font-size:1.05rem; margin:0 0 20px;}
+  .meta-line{display:flex; gap:10px; align-items:center; color:var(--muted); font-size:0.9rem; font-family:'JetBrains Mono',monospace;}
+  .meta-line .dev{color:var(--green);}
+
+  .doc-layout{display:grid; grid-template-columns:240px 1fr; gap:56px; padding:64px 0; align-items:start;}
+  .toc{position:sticky; top:90px;}
+  .toc .kicker{display:block; color:var(--green); font-family:'JetBrains Mono',monospace; font-size:0.85rem; margin-bottom:14px;}
+  .toc .kicker::before{content:"// ";}
+  .toc ol{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:2px;}
+  .toc a{
+    display:block; text-decoration:none; color:var(--muted); font-size:0.92rem;
+    padding:8px 12px; border-radius:6px; border-left:2px solid transparent;
+  }
+  .toc a:hover{color:var(--text); background:var(--panel);}
+  .toc a.active{color:var(--blue); border-left-color:var(--blue); background:var(--panel);}
+
+  .doc-content section{padding:0 0 56px; border:none; scroll-margin-top:90px;}
+  .doc-content section:last-child{padding-bottom:0;}
+  .sec-kicker{display:block; color:var(--purple); font-family:'JetBrains Mono',monospace; font-size:0.85rem; margin-bottom:10px;}
+  .sec-kicker::before{content:"// ";}
+  .doc-content h2{font-size:1.7rem; margin:0 0 18px;}
+  .doc-content h4{font-size:1.05rem; margin:22px 0 6px; color:var(--blue);}
+  .doc-content p{color:var(--muted); margin:0 0 14px; font-size:0.98rem;}
+  .doc-content ul{margin:0 0 14px; padding-left:20px; color:var(--muted);}
+  .doc-content li{margin-bottom:8px;}
+  .doc-content strong{color:var(--text);}
+  .doc-content a.inline-link{color:var(--blue); text-decoration:none; border-bottom:1px solid rgba(88,166,255,0.4);}
+  .doc-content a.inline-link:hover{border-color:var(--blue);}
+
+  .partner-list{list-style:none; margin:0 0 14px; padding:0; display:flex; flex-direction:column; gap:10px;}
+  .partner-list li{background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:14px 18px; color:var(--muted);}
+  .partner-list strong{color:var(--text);}
+  .partner-list a{color:var(--blue); text-decoration:none;}
+
+  .rights-grid{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:8px;}
+  .right-card{background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:20px;}
+  .right-card h4{margin:0 0 8px;}
+  .right-card p{margin:0; font-size:0.9rem;}
+
+  .contact-row{display:flex; gap:14px; flex-wrap:wrap; margin:18px 0;}
+  .btn{display:inline-flex; align-items:center; gap:8px; padding:12px 22px; text-decoration:none; font-weight:700; font-size:0.95rem; border-radius:8px; border:1px solid transparent; transition:transform .12s ease, background .15s ease;}
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{background:var(--blue); color:#0d1117;}
+  .btn-primary:hover{background:#79b8ff;}
+  .btn-ghost{background:transparent; color:var(--text); border-color:var(--border);}
+  .btn-ghost:hover{border-color:var(--blue);}
+
+  .updated-box{display:inline-flex; align-items:center; gap:8px; color:var(--muted); font-size:0.9rem; font-family:'JetBrains Mono',monospace; margin-top:8px;}
+
+  footer{padding:44px 0; color:var(--muted); font-size:0.9rem; border-top:1px solid var(--border);}
+  footer .top-row{display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:28px; margin-bottom:28px;}
+  footer .flinks{display:flex; flex-wrap:wrap; gap:14px 22px; max-width:600px;}
+  footer .flinks a{color:var(--muted); text-decoration:none; font-size:0.88rem;}
+  footer .flinks a:hover{color:var(--text);}
+  footer .copy{padding-top:20px; border-top:1px solid var(--border); text-align:center; font-size:0.82rem;}
+
+  @media (max-width:900px){
+    nav.links{display:none;}
+    .menu-btn{display:block;}
+    .doc-layout{grid-template-columns:1fr; padding-top:40px;}
+    .toc{position:static; border:1px solid var(--border); background:var(--panel); border-radius:12px; padding:20px;}
+    .rights-grid{grid-template-columns:1fr;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="https://elbuscator.github.io/index.html"><span class="bracket">&lt;/&gt;</span> elbuscator</a>
+    <nav class="links">
+      <a href="https://elbuscator.github.io/index.html">Inicio</a>
+      <a href="https://elbuscator.github.io/index.html#apps">Apps</a>
+      <a class="nav-back" href="https://elbuscator.github.io/index.html">← Volver al inicio</a>
+    </nav>
+    <button class="menu-btn" aria-label="Menú">☰</button>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="badge">🔒 Documento legal</span>
+      <h1>Política de Privacidad</h1>
+      <p class="lead">Transparencia sobre cómo se tratan los datos en las aplicaciones desarrolladas por Héctor Pascual Ortiz bajo el nombre elbuscator.</p>
+      <div class="meta-line"><span class="dev">elbuscator</span> · Última actualización: 3 de diciembre de 2026</div>
+    </div>
+  </section>
+
+  <div class="wrap doc-layout">
+    <aside class="toc">
+      <span class="kicker">contenido</span>
+      <ol>
+        <li><a href="#responsable">Responsable de las aplicaciones</a></li>
+        <li><a href="#s1">1. Nuestro propósito</a></li>
+        <li><a href="#s2">2. Datos recopilados</a></li>
+        <li><a href="#s3">3. Cómo obtienen terceros tus datos</a></li>
+        <li><a href="#s4">4. Nuestros socios</a></li>
+        <li><a href="#s5">5. Derechos de los usuarios</a></li>
+        <li><a href="#s6">6. Información adicional</a></li>
+        <li><a href="#s7">7. Cambios en la política</a></li>
+        <li><a href="#s8">8. Contacto</a></li>
+      </ol>
+    </aside>
+
+    <div class="doc-content">
+
+      <section id="responsable">
+        <span class="sec-kicker">00</span>
+        <h2>Responsable de las aplicaciones</h2>
+        <p>El responsable de las aplicaciones y del tratamiento de los datos personales descritos en esta política es:</p>
+        <ul>
+          <li><strong>Nombre y apellidos:</strong> Héctor Pascual Ortiz.</li>
+          <li><strong>Nombre de desarrollador en Google Play:</strong> elbuscator.</li>
+          <li><strong>Correo electrónico de contacto:</strong> <a class="inline-link" href="mailto:elbuscator@gmail.com">elbuscator@gmail.com</a>.</li>
+        </ul>
+        <p>Esta política se aplica a las aplicaciones desarrolladas y publicadas por Héctor Pascual Ortiz bajo el nombre de desarrollador elbuscator en Google Play, siempre que dichas aplicaciones enlacen a esta política de privacidad.</p>
+        <p>La aplicación concreta a la que se refiere esta política se identifica mediante el nombre y la información de su ficha correspondiente en Google Play. Las prácticas específicas de tratamiento de datos pueden variar según las funcionalidades y los servicios integrados en cada aplicación.</p>
+        <p>Para cualquier consulta relacionada con la privacidad o el tratamiento de datos personales, puedes contactar a través del correo electrónico indicado.</p>
+      </section>
+
+      <section id="s1">
+        <span class="sec-kicker">01</span>
+        <h2>Nuestro propósito</h2>
+        <p>Las aplicaciones desarrolladas por elbuscator tienen como finalidad entretener y ser útiles a los usuarios. Queremos que el uso de nuestras aplicaciones sea seguro, y para lograr este propósito hemos creado esta Política de Privacidad.</p>
+        <p>Te recomendamos que la revises con atención para entender cómo gestionamos la información relacionada con el uso de nuestras apps.</p>
+      </section>
+
+      <section id="s2">
+        <span class="sec-kicker">02</span>
+        <h2>Tipos de datos recopilados</h2>
+        <p>Nuestras aplicaciones no están diseñadas para recopilar información personal de manera directa. Todos los permisos que se solicitan son exclusivamente para el correcto funcionamiento de la aplicación.</p>
+        <p>Queremos asegurarte que tu información privada no será utilizada de ninguna otra manera, ni reenviada a terceros de forma indebida. No obstante, a través de servicios de terceros integrados en la app, se pueden recopilar los siguientes datos de forma indirecta:</p>
+        <ul>
+          <li><strong>Datos de uso</strong> — Estadísticas anónimas de interacción con la aplicación.</li>
+          <li><strong>Cookies</strong> — Utilizadas principalmente por los servicios de publicidad de Google.</li>
+        </ul>
+      </section>
+
+      <section id="s3">
+        <span class="sec-kicker">03</span>
+        <h2>¿Cómo obtienen terceros tu información?</h2>
+        <p>Al utilizar nuestras aplicaciones hacemos uso de anuncios personalizados. Para ello, Google consulta información guardada en Cookies y, de esta forma, te muestra anuncios relevantes para ti.</p>
+        <p>También se obtienen estadísticas de uso de la aplicación que permiten monitorear y analizar el tráfico, con el fin de mejorar la experiencia de usuario y detectar errores. En ningún caso estos datos son vendidos ni cedidos a terceros con fines comerciales ajenos al funcionamiento de la app.</p>
+      </section>
+
+      <section id="s4">
+        <span class="sec-kicker">04</span>
+        <h2>Nuestros socios y su uso de la información</h2>
+        <p>Dado que nuestras aplicaciones son gratuitas, cooperamos con Google para mostrar anuncios. No es nuestro objetivo recopilar información privada sobre ti, pero no somos responsables de las acciones de nuestros socios. Te recomendamos consultar sus políticas de privacidad:</p>
+        <ul class="partner-list">
+          <li><strong>Google Play Services</strong> — <a href="https://policies.google.com/privacy?hl=es">policies.google.com/privacy</a></li>
+          <li><strong>Google AdMob</strong> — <a href="https://support.google.com/admob/answer/6128543?hl=es">support.google.com/admob</a></li>
+          <li><strong>Google Analytics for Firebase</strong> — <a href="https://firebase.google.com/policies/analytics">firebase.google.com/policies/analytics</a></li>
+          <li><strong>Firebase Crashlytics</strong> — <a href="https://firebase.google.com/support/privacy?hl=es-419">firebase.google.com/support/privacy</a></li>
+        </ul>
+        <p>Esta lista puede sufrir cambios debido a la adición o sustitución de socios. Te recomendamos revisarla periódicamente.</p>
+      </section>
+
+      <section id="s5">
+        <span class="sec-kicker">05</span>
+        <h2>Derechos de los usuarios</h2>
+        <p>Los usuarios pueden ejercer ciertos derechos con respecto a sus datos procesados. En particular, tienes derecho a:</p>
+        <div class="rights-grid">
+          <div class="right-card"><h4>Retirar el consentimiento</h4><p>Puedes retirar tu consentimiento para el procesamiento de datos personales en cualquier momento.</p></div>
+          <div class="right-card"><h4>Oponerte al procesamiento</h4><p>Puedes oponerte al procesamiento de tus datos si se basa en una base legal distinta al consentimiento.</p></div>
+          <div class="right-card"><h4>Acceder a tus datos</h4><p>Tienes derecho a saber si se están procesando tus datos y a obtener una copia de los mismos.</p></div>
+          <div class="right-card"><h4>Rectificación</h4><p>Puedes solicitar que tus datos sean actualizados o corregidos si son inexactos.</p></div>
+          <div class="right-card"><h4>Restricción del procesamiento</h4><p>En determinadas circunstancias, puedes limitar el procesamiento de tus datos a su mero almacenamiento.</p></div>
+          <div class="right-card"><h4>Eliminación de datos</h4><p>Tienes derecho, en determinadas circunstancias, a solicitar el borrado de tus datos personales.</p></div>
+          <div class="right-card"><h4>Portabilidad</h4><p>Puedes recibir tus datos en formato estructurado y legible por máquina para transferirlos a otro responsable.</p></div>
+          <div class="right-card"><h4>Presentar una queja</h4><p>Tienes derecho a reclamar ante tu autoridad de protección de datos competente.</p></div>
+        </div>
+      </section>
+
+      <section id="s6">
+        <span class="sec-kicker">06</span>
+        <h2>Información adicional</h2>
+        <h4>Acción legal</h4>
+        <p>Los datos personales del usuario pueden ser utilizados con fines legales por el titular en el tribunal o en las etapas previas a posibles acciones legales derivadas del uso indebido de esta aplicación. El usuario declara ser consciente de que se le puede solicitar al titular que revele datos personales a requerimiento de autoridades públicas.</p>
+        <h4>Datos personales adicionales</h4>
+        <p>Además de la información contenida en esta política de privacidad, la aplicación puede proporcionar información adicional y contextual sobre servicios particulares o la recopilación y procesamiento de datos personales cuando lo solicites.</p>
+        <h4>Registros del sistema</h4>
+        <p>Para fines de operación y mantenimiento, esta aplicación y los servicios de terceros integrados pueden recopilar archivos que registran la interacción con la app (registros del sistema) y usar otros datos —como la dirección IP— para este propósito.</p>
+        <h4>Información no contenida en esta política</h4>
+        <p>Puedes solicitar al titular más detalles sobre la recopilación o el procesamiento de datos personales en cualquier momento a través de los datos de contacto que figuran al final de este documento.</p>
+      </section>
+
+      <section id="s7">
+        <span class="sec-kicker">07</span>
+        <h2>Cambios en esta política</h2>
+        <p>El titular se reserva el derecho de realizar cambios en esta política de privacidad en cualquier momento, notificando a los usuarios en esta página. Se recomienda consultarla con frecuencia, prestando atención a la fecha de última modificación.</p>
+        <p>Si los cambios afectan actividades de procesamiento realizadas sobre la base del consentimiento del usuario, el titular obtendrá un nuevo consentimiento cuando sea necesario.</p>
+      </section>
+
+      <section id="s8">
+        <span class="sec-kicker">08</span>
+        <h2>¿Cómo contactar con nosotros?</h2>
+        <p>Si tienes alguna pregunta o inquietud sobre esta política de privacidad, puedes contactarnos por estos canales:</p>
+        <div class="contact-row">
+          <a class="btn btn-primary" href="mailto:elbuscator@gmail.com">✉️ elbuscator@gmail.com</a>
+          <a class="btn btn-ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSchMos6NxqyE7GArwaJSOHlOkULHo1_YjZz0OCFGtaP1RwMEA/viewform?usp=sharing">📋 Formulario de contacto</a>
+        </div>
+        <div class="updated-box">📅 Última actualización: 3 de diciembre de 2026</div>
+      </section>
+
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="top-row">
+      <a class="brand" href="https://elbuscator.github.io/index.html"><span class="bracket">&lt;/&gt;</span> elbuscator</a>
+      <div class="flinks">
+        <a href="https://elbuscator.github.io/index.html">Inicio</a>
+        <a href="https://elbuscator.github.io/index.html#apps">Apps</a>
+        <a href="https://elbuscator.github.io/privacy.html">Privacidad</a>
+      </div>
+    </div>
+    <div class="copy">© 2026 elbuscator · Todos los derechos reservados</div>
+  </div>
+</footer>
+
+<script>
+  const links = document.querySelectorAll('.toc a');
+  const secs = document.querySelectorAll('.doc-content section');
+  const setActive = () => {
+    let current = secs[0]?.id;
+    secs.forEach(s => { if (window.scrollY >= s.offsetTop - 110) current = s.id; });
+    links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + current));
+  };
+  document.addEventListener('scroll', setActive);
+  setActive();
+</script>
+
+</body>
+</html>
