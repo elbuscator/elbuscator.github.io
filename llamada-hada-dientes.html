@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Llamada del Hada de los Dientes · Magia y salud dental</title>
+<meta name="description" content="Sorprende a tus hijos con una llamada mágica del Hada de los Dientes. Consejos de higiene dental, hábitos saludables y el ritual del diente bajo la almohada. Descárgala gratis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#fffaf6;
+    --panel:#fdeefa;
+    --card:#ffffff;
+    --night:#2b1650;
+    --night-2:#6b2f86;
+    --ink:#2f2150;
+    --muted:#74678f;
+    --purple:#e2569f;
+    --purple-dark:#b92f7c;
+    --gold:#f5b942;
+    --line:#f0dcec;
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Baloo 2',sans-serif; font-weight:700; margin:0;}
+  a{color:inherit;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+
+  /* NAV */
+  header.site{position:sticky; top:0; z-index:50; background:rgba(255,250,246,0.92); backdrop-filter:blur(6px); border-bottom:1px solid var(--line);}
+  header.site .wrap{display:flex; align-items:center; justify-content:space-between; padding:14px 24px;}
+  .brand{font-family:'Baloo 2',sans-serif; font-size:1.35rem; font-weight:700; text-decoration:none; display:flex; align-items:center; gap:8px; color:var(--ink);}
+  nav.links{display:flex; gap:26px; align-items:center;}
+  nav.links a{text-decoration:none; color:var(--muted); font-size:0.95rem; font-weight:500; transition:color .15s ease;}
+  nav.links a:hover{color:var(--purple-dark);}
+  .nav-cta{background:var(--purple); color:#fff !important; padding:10px 20px; border-radius:999px; font-weight:700; font-size:0.9rem !important;}
+  .nav-cta:hover{background:var(--purple-dark);}
+  .menu-btn{display:none; background:none; border:1px solid var(--line); border-radius:10px; color:var(--ink); padding:8px 12px; font-size:1.1rem;}
+
+  /* HERO */
+  .hero{
+    position:relative;
+    overflow:hidden;
+    padding:72px 0 88px;
+    text-align:center;
+    color:#fdf1fb;
+    background:
+      radial-gradient(1.5px 1.5px at 12% 22%, #fff 100%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 28% 65%, #fff 100%, transparent 100%),
+      radial-gradient(2px 2px at 42% 18%, #fff 100%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 58% 78%, #fff 100%, transparent 100%),
+      radial-gradient(2px 2px at 72% 30%, #fff 100%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 85% 60%, #fff 100%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 93% 15%, #fff 100%, transparent 100%),
+      radial-gradient(1.5px 1.5px at 20% 85%, #fff 100%, transparent 100%),
+      linear-gradient(160deg, var(--night), var(--night-2));
+    background-repeat:no-repeat;
+  }
+  .flourish{font-size:1.3rem; opacity:0.85; letter-spacing:0.25em; margin-bottom:18px;}
+  .badge{display:inline-block; border:1px solid rgba(255,255,255,0.25); background:rgba(255,255,255,0.08); color:#fdf1fb; font-size:0.85rem; padding:7px 16px; border-radius:999px; margin-bottom:22px;}
+  .hero h1{font-size:clamp(2.4rem, 6vw, 3.6rem); line-height:1.08; margin:0 0 20px; color:#fff;}
+  .hero p.lead{max-width:600px; margin:0 auto 34px; color:#ecd9f5; font-size:1.08rem;}
+  .hero-ctas{display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin-bottom:40px;}
+  .btn{display:inline-block; padding:14px 30px; text-decoration:none; font-weight:700; font-size:1rem; border-radius:999px; border:1px solid transparent; transition:transform .12s ease, background .15s ease;}
+  .btn:hover{transform:translateY(-2px);}
+  .btn-primary{background:var(--gold); color:#3a2600;}
+  .btn-primary:hover{background:#ffc85e;}
+  .btn-ghost{background:transparent; color:#fff; border-color:rgba(255,255,255,0.35);}
+  .btn-ghost:hover{border-color:#fff;}
+  .mood-row{display:flex; gap:14px; justify-content:center; flex-wrap:wrap;}
+  .mood-row span{width:52px; height:52px; display:flex; align-items:center; justify-content:center; font-size:1.5rem; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.2); border-radius:50%;}
+
+  .hero .wrap{position:relative; z-index:1;}
+  .spark{position:absolute; z-index:0; pointer-events:none; opacity:.8; animation:twinkle 3.6s ease-in-out infinite;}
+  .s1{top:14%; left:8%; font-size:1.4rem;} .s2{top:26%; right:9%; font-size:1.8rem; animation-delay:.9s;}
+  .s3{bottom:16%; left:14%; font-size:1.2rem; animation-delay:1.7s;} .s4{bottom:22%; right:16%; font-size:1.4rem; animation-delay:2.5s;}
+  @keyframes twinkle{0%,100%{transform:scale(.8) rotate(0); opacity:.35;}50%{transform:scale(1.15) rotate(12deg); opacity:1;}}
+  @media (prefers-reduced-motion:reduce){.spark{animation:none;}}
+
+  /* SECTION SHELL */
+  section{padding:76px 0;}
+  .eyebrow{color:var(--purple-dark); font-weight:700; font-size:0.95rem; margin-bottom:10px;}
+  .section-head{max-width:600px; margin:0 0 44px;}
+  .section-head h2{font-size:2.1rem; margin:0 0 12px;}
+  .section-head p{color:var(--muted); margin:0; font-size:1.02rem;}
+  .center{text-align:center; margin-left:auto; margin-right:auto;}
+
+  /* FEATURES */
+  .feat-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:20px;}
+  .feat-card{background:var(--card); border:1px solid var(--line); border-radius:20px; padding:30px 26px; position:relative;}
+  .feat-card .icon{font-size:1.9rem; margin-bottom:14px; display:block;}
+  .feat-card h3{font-size:1.15rem; margin:0 0 10px; font-weight:600;}
+  .feat-card p{margin:0; color:var(--muted); font-size:0.95rem;}
+  .tag-premium{position:absolute; top:18px; right:18px; background:var(--gold); color:#3a2600; font-size:0.7rem; font-weight:700; padding:3px 10px; border-radius:999px;}
+
+  /* BENEFITS */
+  #por-que{background:var(--panel); border-radius:28px; margin:0 24px;}
+  #por-que .wrap{padding:0 24px;}
+  .benefit-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px 40px;}
+  .benefit-item{display:flex; gap:14px; align-items:flex-start;}
+  .benefit-item .check{color:var(--purple-dark); font-size:1.2rem; flex-shrink:0; line-height:1.5;}
+  .benefit-item p{margin:0; color:var(--muted);}
+
+  /* HOW IT WORKS */
+  .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:32px;}
+  .step{background:var(--card); border:1px solid var(--line); border-radius:20px; padding:28px;}
+  .step .n{font-family:'Baloo 2',sans-serif; font-size:2.2rem; color:var(--purple); line-height:1; font-weight:800;}
+  .step h3{font-size:1.2rem; margin:12px 0 10px; font-weight:600;}
+  .step p{margin:0; color:var(--muted); font-size:0.95rem;}
+
+  /* PREMIUM */
+  .premium-box{
+    background:linear-gradient(135deg, var(--night), var(--night-2));
+    border-radius:28px;
+    padding:48px;
+    color:#fff;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+  }
+  .premium-box h2{color:#fff; font-size:2rem; margin-bottom:14px;}
+  .premium-box p.intro{color:#ecd9f5; margin-bottom:0;}
+  .premium-list{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px;}
+  .premium-list li{display:flex; gap:12px; align-items:flex-start; color:#f8ecff;}
+  .premium-list li::before{content:"⭐"; flex-shrink:0;}
+
+  /* SCREENSHOTS */
+  .shots{display:flex; gap:16px; overflow-x:auto; padding-bottom:12px; scroll-snap-type:x mandatory;}
+  .shots img{scroll-snap-align:start; flex:0 0 auto; height:300px; width:auto; border-radius:16px; border:1px solid var(--line);}
+  .shots::-webkit-scrollbar{height:8px;}
+  .shots::-webkit-scrollbar-thumb{background:var(--line); border-radius:8px;}
+  .shots::-webkit-scrollbar-track{background:transparent;}
+
+  /* FINAL CTA */
+  .final-cta{text-align:center; background:linear-gradient(160deg, var(--night), var(--night-2)); border-radius:28px; margin:0 24px; color:#fff; padding:64px 24px;}
+  .final-cta h2{font-size:2.2rem; margin:0 0 16px; color:#fff;}
+  .final-cta p{color:#ecd9f5; margin:0 0 30px;}
+  .fine-print{margin-top:18px; color:#d3bfe6; font-size:0.85rem; max-width:520px; margin-left:auto; margin-right:auto;}
+
+  /* FOOTER */
+  footer{padding:40px 0; color:var(--muted); font-size:0.9rem;}
+  footer .wrap{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;}
+  footer .flinks{display:flex; gap:20px;}
+  footer .flinks a{color:var(--muted); text-decoration:none;}
+  footer .flinks a:hover{color:var(--ink);}
+  footer .copy{width:100%; padding-top:20px; border-top:1px solid var(--line); text-align:center; font-size:0.82rem;}
+
+  nav.links.open{display:flex !important; position:absolute; top:100%; left:0; right:0; flex-direction:column; gap:16px; padding:20px 24px; background:var(--bg); border-bottom:1px solid var(--line);}
+  @media (max-width:860px){
+    nav.links{display:none;}
+    .menu-btn{display:block;}
+    .feat-grid{grid-template-columns:1fr;}
+    .benefit-grid{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr;}
+    .premium-box{grid-template-columns:1fr;}
+    #por-que{margin:0 12px;}
+    .final-cta{margin:0 12px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">🧚‍♀️ Hada de los Dientes</a>
+    <nav class="links">
+      <a href="#caracteristicas">Características</a>
+      <a href="#por-que">¿Por qué?</a>
+      <a href="#como">Cómo funciona</a>
+      <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.elbuscator.llamadadelhadadelosdientes">Descargar</a>
+    </nav>
+    <button class="menu-btn" aria-label="Menú" onclick="document.querySelector('nav.links').classList.toggle('open')">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <span class="spark s1">✨</span><span class="spark s2">⭐</span><span class="spark s3">✨</span><span class="spark s4">🌟</span>
+    <div class="wrap">
+      <div class="flourish">🌙 ✨ 🧚‍♀️ 🦷 ⭐</div>
+      <span class="badge">🎁 Descarga gratis en Google Play</span>
+      <h1>Llamada del Hada de los Dientes</h1>
+      <p class="lead">Convierte cada diente caído en un momento mágico e inolvidable. El Hada de los Dientes llama a tus peques, les explica por qué es tan importante cuidar su sonrisa y les recuerda dejar el diente bajo la almohada para recibir su regalo.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.elbuscator.llamadadelhadadelosdientes">Descargar gratis</a>
+        <a class="btn btn-ghost" href="#como">Ver cómo funciona ↓</a>
+      </div>
+      <div class="mood-row">
+        <span>😄</span><span>🧚‍♀️</span><span>🦷</span><span>🎁</span><span>✨</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="caracteristicas">
+    <div class="wrap">
+      <div class="section-head center">
+        <div class="eyebrow center">✨ Características</div>
+        <h2>Todo lo necesario para una noche mágica</h2>
+        <p>Pensada para convertir la caída de cada diente en un recuerdo inolvidable.</p>
+      </div>
+      <div class="feat-grid">
+        <div class="feat-card">
+          <span class="icon">📞</span>
+          <h3>Llamada mágica al instante</h3>
+          <p>Pulsa «Recibir Llamada» y prepárate: el Hada de los Dientes llamará directamente a tu teléfono.</p>
+        </div>
+        <div class="feat-card">
+          <span class="icon">🧚‍♀️</span>
+          <h3>Llamada personalizada</h3>
+          <p>Una simulación de alta calidad en la que el Hada de los Dientes habla directamente con los más pequeños.</p>
+        </div>
+        <div class="feat-card">
+          <span class="icon">🪥</span>
+          <h3>Fomenta la salud dental</h3>
+          <p>El Hada explica la importancia de cepillarse los dientes tres veces al día para mantenerlos sanos y brillantes.</p>
+        </div>
+        <div class="feat-card">
+          <span class="icon">🍎</span>
+          <h3>Consejos saludables</h3>
+          <p>Motiva a comer más fruta y a evitar los dulces para proteger sus sonrisas.</p>
+        </div>
+        <div class="feat-card">
+          <span class="icon">🛏️</span>
+          <h3>El ritual del diente</h3>
+          <p>Recuerda a los niños que deben dejar el diente bajo la almohada para recibir su merecido regalo.</p>
+        </div>
+        <div class="feat-card">
+          <span class="icon">🌍</span>
+          <h3>Voces en español</h3>
+          <p>Una experiencia auténtica y mágica, perfecta también para familias bilingües.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="por-que">
+    <div class="wrap" style="padding-top:56px; padding-bottom:56px;">
+      <div class="section-head">
+        <div class="eyebrow">💡 ¿Por qué usarla?</div>
+        <h2>Magia de verdad para toda la familia</h2>
+        <p>Un momento especial, pensado tanto para los peques como para quienes les acompañan.</p>
+      </div>
+      <div class="benefit-grid">
+        <div class="benefit-item"><span class="check">✓</span><p>Convierte cada diente caído en un recuerdo mágico e inolvidable.</p></div>
+        <div class="benefit-item"><span class="check">✓</span><p>Refuerza los hábitos de higiene dental de forma divertida y emocionante.</p></div>
+        <div class="benefit-item"><span class="check">✓</span><p>Una herramienta perfecta para que los padres premien a sus hijos con ilusión.</p></div>
+        <div class="benefit-item"><span class="check">✓</span><p>Apta para todos los públicos, con clasificación para mayores de 3 años.</p></div>
+        <div class="benefit-item"><span class="check">✓</span><p>Sin configuraciones complicadas: solo pulsar un botón y disfrutar del momento.</p></div>
+        <div class="benefit-item"><span class="check">✓</span><p>Más de 10.000 descargas: muchas familias ya han compartido esta magia.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="como">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">📖 Cómo funciona</div>
+        <h2>3 pasos para la magia</h2>
+        <p>Así de fácil es sorprender a tus hijos con una llamada inolvidable.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="n">1</div>
+          <h3>Pulsa «Recibir Llamada» 📲</h3>
+          <p>Abre la app y toca el botón para que empiece la magia.</p>
+        </div>
+        <div class="step">
+          <div class="n">2</div>
+          <h3>Deja el móvil en un lugar especial 🧚‍♀️</h3>
+          <p>Coloca el teléfono en un sitio especial o entrégaselo a tu peque cuando suene.</p>
+        </div>
+        <div class="step">
+          <div class="n">3</div>
+          <h3>Disfruta de su cara de asombro 🤩</h3>
+          <p>El Hada da sus consejos y recuerda dejar el diente bajo la almohada para recibir su regalo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="padres">
+    <div class="wrap">
+      <div class="premium-box">
+        <div>
+          <div class="eyebrow" style="color:var(--gold);">💌 Nota para padres</div>
+          <h2>Pensada para vivirla en familia</h2>
+          <p class="intro">Una forma divertida de premiar a tus hijos y de enseñarles a cuidar su sonrisa.</p>
+        </div>
+        <ul class="premium-list">
+          <li>Voces en español: una experiencia auténtica y mágica, ideal también para familias bilingües.</li>
+          <li>Apta para mayores de 3 años, con una experiencia sencilla e intuitiva.</li>
+          <li>Gratuita y con anuncios.</li>
+          <li>La llamada es una simulación con fines de entretenimiento: no ofrece comunicación real.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="capturas">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Un vistazo a la magia</h2>
+        <p>Así es la experiencia que vivirán tus hijos con cada llamada.</p>
+      </div>
+      <div class="shots">
+        <img loading="lazy" src="https://play-lh.googleusercontent.com/XOrzeQaLnZhP8J5E-LABRvn0jWmY5vfsP6bfzWMT3lxEmNBbcyn1-gljSRCE3HmC6RNP-I4u-l5n2d7E6Q4W=w526-h296" alt="Captura 1 de la app Llamada del Hada de los Dientes">
+        <img loading="lazy" src="https://play-lh.googleusercontent.com/6oBDuxdlvJtdynsRNgkkE65WOr2sLxi-OTDGBB5gjaFdMoJdwJMCak1FGcSiYyKmZNOhmG4dFtqKyfb1eSSu=w526-h296" alt="Captura 2 de la app Llamada del Hada de los Dientes">
+        <img loading="lazy" src="https://play-lh.googleusercontent.com/4oPg4pEWloCwBaqsYk39SjIuF8SF4U03tfi8BxdRSgIkb8LJ69GxVHy2kZJlScxmFw8H6ss9VqkkhkF3Je9KIQY=w526-h296" alt="Captura 3 de la app Llamada del Hada de los Dientes">
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta">
+    <div class="wrap">
+      <h2>¡Sorprende a tus hijos con una llamada mágica! 🧚‍♀️✨</h2>
+      <p>Descarga la app y regálales un recuerdo que no olvidarán.</p>
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.elbuscator.llamadadelhadadelosdientes">Descargar en Google Play</a>
+      <div class="fine-print">Gratis · Contiene anuncios · Para mayores de 3 años · La llamada es simulada, con fines de entretenimiento.</div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="brand" style="font-size:1.15rem;">🧚‍♀️ Hada de los Dientes</span>
+    <div class="flinks">
+      <a href="https://elbuscator.github.io">← Inicio</a>
+      <a href="https://elbuscatorapps.blogspot.com/p/politica-de-privacidad-hd.html">Privacidad</a>
+      <a href="https://play.google.com/store/apps/details?id=com.elbuscator.llamadadelhadadelosdientes">Google Play</a>
+    </div>
+    <div class="copy">© 2026 elbuscator · Todos los derechos reservados</div>
+  </div>
+</footer>
+
+</body>
+</html>
