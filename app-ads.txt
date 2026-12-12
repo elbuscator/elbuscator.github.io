@@ -1438,3 +1438,57 @@ sharethrough.com, ibazay96, RESELLER, d53b998a7bd4ecd2
 media.net, 8cu355vs4, RESELLER
 smartadserver.com, 4578, RESELLER, 060d053dcf45cbf3
 pubmatic.com, 166335, RESELLER, 5d62403b186f2ace
+triplelift.com, 14705, RESELLER, 6c33edb13117fd86
+pubmatic.com, 168244, RESELLER, 5d62403b186f2ace
+smartadserver.com, 4525, RESELLER, 060d053dcf45cbf3
+media.net, 8CUUQ286L, RESELLER
+openx.com, 565175463, RESELLER, 6a698e2ec38604c6
+dauup.com, 34222, RESELLER, 4daba13e2b0dfd9
+vidazoo.com, 6a3384a48eca8f6ddad62520, RESELLER, b6ada874b4d7d0b2
+rubiconproject.com, 24084, RESELLER, 0bfd66d529a55807
+pubmatic.com, 165750, RESELLER, 5d62403b186f2ace
+loopme.com, 20775, RESELLER, 6c8d5f95897a5a3b
+stroeer.com, 17379, RESELLER
+nativo.com, 5958, RESELLER, 59521ca7cc5e9fee
+media.net, 8CUSC3UJ7, RESELLER
+pubmatic.com, 95054, RESELLER, 5d62403b186f2ace
+spinx.biz, 1373698903, RESELLER, 9f2711e9aaa9f992
+triplelift.com, 8614, RESELLER, 6c33edb13117fd86
+pubmatic.com, 166385, RESELLER, 5d62403b186f2ace
+zetaglobal.net, 525, RESELLER
+media.net, 8CAXEGFDP, RESELLER
+triplelift.com, 14705-EB, RESELLER
+bold-win.com, 1013, RESELLER, 71746737d0bab951
+adwmg.com, 159512, RESELLER, c9688a22012618e7
+smartclip.net, 14679, RESELLER
+lijit.com, 606973, RESELLER, fafdf38b16bf6b2b
+triplelift.com, 14709, RESELLER, 6c33edb13117fd86
+bold-win.com, 1189, RESELLER, 71746737d0bab951
+themediagrid.com, JVHG38, RESELLER, 9fac4a4a87c2a44f
+pubmatic.com, 165874, RESELLER, 5d62403b186f2ace
+sharethrough.com, 4568, RESELLER, d53b998a7bd4ecd2
+appnexus.com, 17973, RESELLER, f5ab79cb980f11d1
+smaato.com, 1100058938, RESELLER, 07bcf65f187117b4
+video.unrulymedia.com, 947824792, RESELLER
+undertone.com, 4325, RESELLER
+triplelift.com, 6998, RESELLER, 6c33edb13117fd86
+video.unrulymedia.com, 201313863, RESELLER
+monetrix.ai, 10761, RESELLER
+my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
+start.io, 131192070, RESELLER
+netmarvel.com, 1011828, RESELLER, ca3509163a633862
+loopme.com, 2896, RESELLER, 6c8d5f95897a5a3b
+rubiconproject.com, 28341, RESELLER, 0bfd66d529a55807
+rubiconproject.com, 28169, RESELLER, 0bfd66d529a55807
+e-planning.net, 79ded3cfca3d3b78, RESELLER, c1ba615865ed87b2
+pubmatic.com, 165854, RESELLER, 5d62403b186f2ace
+nativo.com, 6089, RESELLER, 59521ca7cc5e9fee
+verve.com, 1008379, RESELLER, 0c8f5958fc2d6270
+taurusx.com, 70097, RESELLER
+smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
+openx.com, 563905670, RESELLER, 6a698e2ec38604c6
+bigo.sg, adidz3dyfp, RESELLER
+triplelift.com, 14798, RESELLER, 6c33edb13117fd86
+vidoomy.com, 8953515, RESELLER
+brightmountainmedia.com, 2686958, RESELLER
+odeeo.io, 118848844, RESELLER, 36cfd73091d5c3fc
