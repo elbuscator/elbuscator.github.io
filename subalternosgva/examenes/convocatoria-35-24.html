@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14253d">
+<meta name="description" content="Test interactivo del examen de Subalternos GVA, Convocatoria 35/24. Modalidades Límite o Leve (30 preguntas) y Moderado (20 preguntas), con retroalimentación y referencias normativas.">
+<title>Subalternos GVA | Oposiciones y Bolsa · Examen 35/24</title>
+<style>
+:root{--ink:#17243a;--muted:#66748a;--navy:#14253d;--blue:#2763a6;--sky:#eaf2fb;--paper:#f4f7fb;--line:#dce4ef;--green:#16784b;--green-bg:#e9f7ef;--red:#b64040;--red-bg:#fff0ef;--amber:#8b5d10;--amber-bg:#fff7e6;--yellow:#ffdc70;--yellow-soft:#fff5d5;--white:#fff;--shadow:0 12px 34px rgba(25,45,75,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--blue)}.top{background:var(--navy);color:#fff;padding:22px max(20px,calc((100vw - 1060px)/2)) 27px}.hero{max-width:1060px;margin:auto}.hero-topline{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}.brand{font-weight:850;letter-spacing:.055em;font-size:.86rem;color:#d9e5f5}.back-home{display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border-radius:999px;background:var(--yellow);color:#14253d;font-size:.84rem;font-weight:850;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s}.back-home:hover{background:#ffe89e;transform:translateY(-2px)}.eyebrow{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:#b8cce8;font-weight:800;margin:10px 0 4px}.top h1{font-size:clamp(1.7rem,4vw,2.55rem);line-height:1.13;margin:0 0 10px}.top p{margin:0;color:#d4dfef;max-width:820px}.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.pill{border:1px solid #536a88;background:#203653;color:#f5f8fc;padding:6px 11px;border-radius:999px;font-size:.84rem}
+.modality-picker{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.modality-btn{border:1px solid #536a88;background:#203653;color:#f5f8fc;padding:10px 16px;border-radius:999px;font:inherit;font-weight:800;cursor:pointer;transition:background .2s,border-color .2s}.modality-btn:hover{background:#2c4a6e}.modality-btn.active{background:var(--yellow);color:#14253d;border-color:var(--yellow)}
+.community-strip{max-width:1060px;margin:18px auto 0;padding:0 18px;display:grid;grid-template-columns:1fr 1fr;gap:13px}.community-card{display:flex;align-items:center;gap:13px;padding:15px 17px;border-radius:16px;background:var(--yellow-soft);border:1px solid #f0d47a;color:#25324a;text-decoration:none;box-shadow:0 7px 20px rgba(25,45,75,.06);transition:transform .18s,box-shadow .18s}.community-card:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(25,45,75,.10)}.community-icon{width:42px;height:42px;display:grid;place-items:center;flex:0 0 42px;border-radius:13px;background:var(--yellow);font-size:1.3rem}.community-copy{min-width:0;flex:1}.community-copy strong{display:block;color:#182941;font-size:.95rem}.community-copy span{display:block;color:#66572f;font-size:.81rem;line-height:1.35;margin-top:2px}.community-action{font-size:.82rem;font-weight:850;color:#654710;white-space:nowrap}.wrap{max-width:1060px;margin:23px auto 60px;padding:0 18px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:20px;align-items:start}.main{min-width:0}.panel,.sidecard{background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.intro{padding:18px 20px;margin-bottom:16px}.intro strong{color:var(--navy)}.intro p{margin:0;color:var(--muted)}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;flex-wrap:wrap}.page-title{font-weight:800;color:var(--navy)}.progress-wrap{height:8px;background:#e2e9f2;border-radius:30px;overflow:hidden;margin:12px 0 18px}.progress{height:100%;width:0;background:linear-gradient(90deg,#2c72b9,#4a9b91);transition:width .2s}.question{padding:20px 21px;margin:0 0 14px;scroll-margin-top:14px}.qhead{display:flex;align-items:flex-start;gap:12px}.qnum{flex:0 0 38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--sky);color:var(--blue);font-weight:850}.qbody{min-width:0;flex:1}.qbody h2{font-size:1.03rem;line-height:1.5;margin:3px 0 15px;font-weight:720}.options{display:grid;gap:9px}.option{display:flex;gap:11px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:12px 13px;background:#fff;cursor:pointer;transition:border-color .15s,background .15s}.option:hover{border-color:#9bb8d7;background:#f8fbff}.option input{margin:4px 0 0;accent-color:var(--blue);flex:0 0 auto;transform:scale(1.08)}.letter{font-weight:850;color:#586982;min-width:19px}.option.selected{border-color:#80a8d1;background:#eff6ff}.option.correct{border-color:#8ec4a5;background:var(--green-bg)}.option.incorrect{border-color:#e1a09a;background:var(--red-bg)}.feedback{margin:15px 0 0 50px;padding:14px 15px;border-radius:12px;border:1px solid var(--line);background:#f7f9fc}.feedback.good{border-color:#b9ddc7;background:var(--green-bg)}.feedback.bad{border-color:#efc0bc;background:var(--red-bg)}.feedback h3{margin:0 0 6px;font-size:.94rem}.feedback p{margin:5px 0;font-size:.92rem}.law{display:inline-block;font-weight:800;color:var(--navy);margin:7px 0 2px}.article{font-weight:850;color:#305a85}.note{margin-top:9px;padding:10px 12px;border-left:3px solid #d5a548;background:var(--amber-bg);border-radius:7px;font-size:.88rem;color:#654914}.note a{font-weight:750}.nav{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:18px 0 0}.navgroup{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--navy);padding:10px 15px;font:inherit;font-weight:700;cursor:pointer}.btn:hover{border-color:#9bb8d7;background:#f7fbff}.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}.btn.primary:hover{background:#1e538e}.btn:disabled{opacity:.42;cursor:not-allowed}.pages{display:flex;gap:6px;flex-wrap:wrap}.pagebtn{border:1px solid var(--line);background:#fff;color:#57677d;border-radius:9px;padding:8px 11px;cursor:pointer;font-weight:700}.pagebtn.active{background:var(--navy);border-color:var(--navy);color:#fff}.side{position:sticky;top:15px;display:grid;gap:14px}.sidecard{padding:17px}.sidecard h2{font-size:.98rem;margin:0 0 12px;color:var(--navy)}.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}.stat{background:#f4f7fb;border-radius:12px;padding:11px}.stat strong{display:block;font-size:1.35rem;color:var(--navy);line-height:1.2}.stat span{font-size:.77rem;color:var(--muted)}.timer{font-size:1.8rem;letter-spacing:.05em;font-weight:850;text-align:center;margin:10px 0;color:var(--navy);font-variant-numeric:tabular-nums}.timer-actions{display:flex;gap:7px}.timer-actions .btn{flex:1;padding:8px 6px;font-size:.82rem}.small{font-size:.83rem;color:var(--muted)}.key-progress{display:flex;justify-content:space-between;gap:8px;font-size:.85rem;color:var(--muted);margin:8px 0 5px}.summary{display:none;margin-top:20px;padding:22px}.summary.show{display:block}.summary h2{margin:0 0 8px;color:var(--navy)}.result-big{font-size:2.5rem;font-weight:900;color:var(--blue);line-height:1.1;margin:10px 0}.result-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}.result-box{padding:13px;border-radius:12px;background:#f2f6fb}.result-box strong{display:block;font-size:1.4rem}.footer{border-top:1px solid var(--line);margin-top:32px;padding:18px 2px;color:var(--muted);font-size:.84rem}.footer a{color:var(--blue)}.footer p{margin:8px 0}.subtle{font-size:.82rem;color:var(--muted)}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.side{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}.sidecard:last-child{grid-column:1/-1}}
+@media(max-width:650px){.community-strip{grid-template-columns:1fr;margin-top:14px;gap:9px}.community-card{padding:13px 14px}.community-action{font-size:.78rem}}
+@media(max-width:560px){.top{padding:19px 18px 23px}.hero-topline{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:17px}.wrap{margin:17px auto 38px;padding:0 12px}.question{padding:16px 14px}.qhead{gap:9px}.qnum{flex-basis:33px;height:33px;border-radius:10px}.qbody h2{font-size:.97rem}.option{padding:10px}.feedback{margin-left:0}.side{grid-template-columns:1fr}.sidecard:last-child{grid-column:auto}.result-grid{grid-template-columns:1fr 1fr}.nav{align-items:stretch}.navgroup{width:100%}.navgroup .btn{flex:1}.pages{justify-content:center;width:100%}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="hero">
+    <div class="hero-topline">
+      <div class="brand">SUBALTERNOS GVA</div>
+      <a href="../index.html" class="back-home">← Volver a Subalternos GVA</a>
+    </div>
+    <div class="eyebrow">Área de prácticas · Proceso de estabilización</div>
+    <h1>Convocatoria 35/24</h1>
+    <p>Ejercicio único de acceso a la Agrupación Profesional Funcionarial de Subalternos de la Administración de la Generalitat. Turno de personas con discapacidad intelectual. Elige la modalidad y practica con retroalimentación y referencia normativa.</p>
+    <div class="meta">
+      <span class="pill" id="modalityPill">Modalidad: Límite o Leve · 30 preguntas</span>
+      <span class="pill" id="timePill">Tiempo oficial: 90 minutos</span>
+      <span class="pill" id="totalPill">Preguntas evaluables: 30</span>
+    </div>
+    <div class="modality-picker" role="group" aria-label="Selecciona la modalidad">
+      <button class="modality-btn active" id="btnLeve" type="button">Límite o Leve · 30 preguntas</button>
+      <button class="modality-btn" id="btnModerado" type="button">Moderado · 20 preguntas</button>
+    </div>
+  </div>
+</header>
+<section class="community-strip" aria-label="Comunidad y apoyo al proyecto">
+  <a class="community-card" href="https://www.facebook.com/groups/subalternosgva" target="_blank" rel="noopener">
+    <span class="community-icon" aria-hidden="true">👥</span>
+    <span class="community-copy"><strong>Únete al grupo de Facebook</strong><span>Comparte dudas, novedades y recursos con otras personas opositoras.</span></span>
+    <span class="community-action">Entrar ↗</span>
+  </a>
+  <a class="community-card" href="https://buymeacoffee.com/elbuscator" target="_blank" rel="noopener">
+    <span class="community-icon" aria-hidden="true">☕</span>
+    <span class="community-copy"><strong>Apoya el proyecto con un café</strong><span>Una pequeña aportación ayuda a mantener y ampliar estos materiales.</span></span>
+    <span class="community-action">Invitar ↗</span>
+  </a>
+</section>
+<main class="wrap">
+  <div class="layout">
+    <section class="main">
+      <div class="panel intro">
+        <p><strong>Cómo practicar:</strong> selecciona una respuesta en cada pregunta. La retroalimentación aparece al momento con la opción correcta y la referencia normativa o de conocimiento práctico que sirve de apoyo. Puedes cambiar de modalidad en cualquier momento desde los botones superiores.</p>
+      </div>
+      <div class="toolbar"><div class="page-title" id="pageTitle">Página 1 de 3 · Preguntas 1–10</div><div class="small" id="answeredLabel">0 de 30 respondidas</div></div>
+      <div class="progress-wrap" aria-label="Progreso del test"><div class="progress" id="progress"></div></div>
+      <div id="questionList"></div>
+      <div class="nav">
+        <div class="navgroup"><button class="btn" id="prevBtn" type="button">← Anterior</button><button class="btn primary" id="nextBtn" type="button">Siguiente →</button></div>
+        <div class="pages" id="pageButtons" aria-label="Páginas del examen"></div>
+      </div>
+      <section class="panel summary" id="summary" aria-live="polite"></section>
+      <div class="footer">
+        <strong>Sobre las referencias jurídicas.</strong> El test se basa en los cuestionarios y plantillas aportados. Cuando una pregunta es práctica y no identifica un precepto legal directo, se indica expresamente en lugar de inventar una referencia.
+        <p>Recurso de estudio no oficial. Algunas normas incluidas en preguntas de 2024 pueden haber cambiado posteriormente. Consulta siempre su versión vigente para preparar una convocatoria actual.</p>
+        <a href="https://www.facebook.com/groups/subalternosgva" target="_blank" rel="noopener">Grupo de Facebook Subalternos GVA</a> · <a href="https://buymeacoffee.com/elbuscator" target="_blank" rel="noopener">Invítame a un café ☕</a>
+      </div>
+    </section>
+    <aside class="side">
+      <div class="sidecard">
+        <h2>Tu progreso</h2>
+        <div class="stats">
+          <div class="stat"><strong id="statAnswered">0</strong><span>Respondidas</span></div>
+          <div class="stat"><strong id="statCorrect">0</strong><span>Correctas</span></div>
+          <div class="stat"><strong id="statWrong">0</strong><span>Incorrectas</span></div>
+          <div class="stat"><strong id="statPending">30</strong><span>Pendientes</span></div>
+        </div>
+        <div class="key-progress"><span>Aciertos sobre respondidas</span><strong id="accuracy">—</strong></div>
+      </div>
+      <div class="sidecard">
+        <h2>Simulación de tiempo</h2>
+        <div class="small" id="timerOfficialLabel">Duración indicada en el examen oficial</div>
+        <div class="timer" id="timer">90:00</div>
+        <div class="timer-actions"><button class="btn primary" id="timerStart" type="button">Iniciar</button><button class="btn" id="timerReset" type="button">Reiniciar</button></div>
+        <p class="small" id="timerStatus">El cronómetro es opcional; empieza cuando estés preparado.</p>
+      </div>
+      <div class="sidecard">
+        <h2>Navegación</h2>
+        <p class="small">El examen conserva las preguntas de la modalidad seleccionada. Puedes finalizar y ver el resultado cuando quieras.</p>
+        <button class="btn" style="width:100%" id="finishBtn" type="button">Finalizar y ver resultado</button>
+      </div>
+    </aside>
+  </div>
+</main>
+<script>
+const leveQuestions = [
+  {n:1,prompt:`¿A quién afectan las decisiones que toma el Gobierno de la comunidad autónoma?`,options:[`A los ciudadanos de todo el país.`,`A los ciudadanos de las ciudades de Ceuta y Melilla.`,`A los ciudadanos de esa comunidad autónoma.`],answer:`C`,explanation:`Las decisiones del Gobierno de una comunidad autónoma afectan a los ciudadanos de esa comunidad autónoma, en el ámbito de sus competencias.`,law:`Constitución Española`,article:`Artículo 137`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229`},
+  {n:2,prompt:`La Constitución dice que la Administración hará su trabajo de acuerdo con unos requisitos a los que llamamos principios. ¿Cuál de las siguientes opciones es uno de esos principios?`,options:[`Centralización.`,`Desconcentración.`,`Descoordinación.`],answer:`B`,explanation:`El artículo 103.1 de la Constitución establece que la Administración Pública actúa de acuerdo con los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación. La desconcentración es uno de ellos.`,law:`Constitución Española`,article:`Artículo 103.1`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229`},
+  {n:3,prompt:`¿Quién elige a los concejales?`,options:[`El alcalde de cada ayuntamiento.`,`El Presidente de la Diputación Provincial.`,`Los ciudadanos de cada pueblo o ciudad.`],answer:`C`,explanation:`Los concejales son elegidos por los ciudadanos mediante sufragio universal, libre, igual, directo y secreto en las elecciones municipales.`,law:`Constitución Española y Ley Orgánica 5/1985, del Régimen Electoral General`,article:`Artículo 140 CE; artículo 176 LOREG`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672`},
+  {n:4,prompt:`¿Cómo se denomina a la manera de hacer un trabajo en la Administración siguiendo unos pasos muy claros?`,options:[`Coordinación.`,`Procedimiento.`,`Órgano administrativo.`],answer:`B`,explanation:`El procedimiento administrativo es el conjunto ordenado de trámites y actos que la Administración sigue para adoptar una decisión o resolver un asunto.`,law:`Ley 39/2015, del Procedimiento Administrativo Común`,article:`Artículos 1 y 2`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565`},
+  {n:5,prompt:`¿Qué es la correspondencia?`,options:[`Es el conjunto de mensajes y wasaps que envía o recibe una persona o una Administración.`,`Es el conjunto de cartas y paquetes que envía o recibe una persona o una Administración.`,`Es el conjunto de revistas y periódicos que envía o recibe una persona o una Administración.`],answer:`B`,explanation:`En el ámbito administrativo y postal, la correspondencia comprende cartas, paquetes y otros envíos postales. No incluye mensajes electrónicos ni publicaciones periódicas en sentido estricto.`,law:`Conocimiento práctico de servicios postales`,article:`Sin artículo legal específico`,url:``},
+  {n:6,prompt:`¿Qué se entiende por circulación interna de paquetería y documentación?`,options:[`Al traslado de personas entre departamentos.`,`Al traslado de documentos, paquetes y portafirmas entre las diferentes consellerias.`,`Al traslado de documentos, paquetes y portafirmas entre los departamentos y personas.`],answer:`C`,explanation:`La circulación interna comprende el traslado de documentos, paquetes y portafirmas entre los distintos departamentos y personas de la Administración.`,law:`Conocimiento práctico de gestión documental`,article:`Sin artículo legal específico`,url:``},
+  {n:7,prompt:`¿Cómo se pueden clasificar las cartas según el tipo de envío?`,options:[`Carta ordinaria, carta certificada simple y carta urgente.`,`Carta normalizada, carta certificada, carta certificada con acuse de recibo y carta urgente.`,`Carta ordinaria, carta certificada, carta certificada con acuse de recibo y carta urgente.`],answer:`C`,explanation:`Según el tipo de envío, las cartas pueden ser ordinarias, certificadas, certificadas con acuse de recibo y urgentes. La opción C es la correcta.`,law:`Conocimiento práctico de servicios postales`,article:`Sin artículo legal específico`,url:``},
+  {n:8,prompt:`Indique cuál de las siguientes opciones es correcta en relación con la correspondencia de salida:`,options:[`El envío consiste en entregar la correspondencia al servicio de Correos o a las empresas de mensajería para que se encarguen de hacerlo llegar rápidamente y seguro a las consellerias.`,`El envío consiste en entregar la correspondencia al servicio de Correos o a las empresas de mensajería para que se encarguen de su custodia.`,`El envío consiste en entregar la correspondencia al servicio de Correos o a las empresas de mensajería para que se encarguen de hacerlo llegar hasta su destino.`],answer:`C`,explanation:`El envío de correspondencia de salida consiste en entregarla al operador postal o mensajería para que la haga llegar a su destino. No se trata de custodia ni de hacerlo llegar a las consellerias en general, sino al destinatario.`,law:`Conocimiento práctico de servicios postales`,article:`Sin artículo legal específico`,url:``},
+  {n:9,prompt:`¿Qué tipos de trabajos podemos realizar con las fotocopiadoras multifunción?`,options:[`Fotocopiar, imprimir y escanear documentos.`,`Fotocopiar, ordenar y registrar documentos.`,`Fotocopiar, imprimir y ordenar documentos.`],answer:`A`,explanation:`Las fotocopiadoras multifunción permiten fotocopiar, imprimir y escanear documentos. Ordenar es una función de acabado, pero no define el tipo de trabajo principal.`,law:`Conocimiento práctico de reprografía`,article:`Sin artículo legal específico`,url:``},
+  {n:10,prompt:`Indique cuál de las siguientes opciones es correcta:`,options:[`Para encender la fotocopiadora debes pulsar el interruptor en la posición de Off.`,`Todas las fotocopiadoras multifunción tienen unas funciones comunes: fotocopian por las dos caras del papel, amplían o reducen la imagen, pueden hacer fotocopias en color o usar varios tamaños de papel.`,`Mientras se calienta la fotocopiadora se pueden hacer fotocopias.`],answer:`B`,explanation:`Las fotocopiadoras multifunción suelen compartir funciones como dúplex, ampliación/reducción, color y varios tamaños de papel. Para encender se pulsa en On, y durante el calentamiento no se pueden hacer copias.`,law:`Conocimiento práctico de reprografía`,article:`Sin artículo legal específico`,url:``},
+  {n:11,prompt:`¿Qué es el panel de control de una fotocopiadora?`,options:[`Es el interruptor de encendido de la fotocopiadora y tiene dos posiciones.`,`Es la parte de la fotocopiadora donde están todos los botones que necesitamos para hacer fotocopias.`,`Es la bandeja de la fotocopiadora donde se coloca el papel para hacer las fotocopias.`],answer:`B`,explanation:`El panel de control es la parte con botones y pantalla para configurar y ejecutar las copias.`,law:`Conocimiento práctico de reprografía`,article:`Sin artículo legal específico`,url:``},
+  {n:12,prompt:`Usamos la función dúplex de la fotocopiadora:`,options:[`Cuando nos piden las fotocopias el doble de grandes de lo que son los documentos que tenemos que copiar.`,`Cuando los documentos que tenemos que copiar son el doble de grandes que las fotocopias que nos piden.`,`Cuando los documentos que tenemos que copiar están impresos solo en una cara del papel y nos piden las fotocopias usando las dos caras.`],answer:`C`,explanation:`La función dúplex permite copiar o imprimir por las dos caras del papel. Se usa cuando se quiere pasar de una cara a doble cara.`,law:`Conocimiento práctico de reprografía`,article:`Sin artículo legal específico`,url:``},
+  {n:13,prompt:`Las termoencuadernadoras:`,options:[`Hacen agujeros calentando el papel y las tapas por un lado.`,`Funcionan calentando un pegamento que une las hojas.`,`Trituran el papel en finas tiras de papel.`],answer:`B`,explanation:`Las termoencuadernadoras utilizan calor para fundir un pegamento (lomo térmico) que une las hojas.`,law:`Conocimiento práctico de reprografía`,article:`Sin artículo legal específico`,url:``},
+  {n:14,prompt:`¿Todas las personas españolas son iguales ante la ley?`,options:[`No, porque a cada persona se le aplica una norma según los impuestos que pague.`,`Sí, porque todas las personas tenemos los mismos derechos y las mismas obligaciones.`,`No, porque cada persona tiene unos derechos y unas obligaciones diferentes.`],answer:`B`,explanation:`El artículo 14 de la Constitución establece que los españoles son iguales ante la ley, sin discriminación. Esto implica igualdad de derechos y obligaciones.`,law:`Constitución Española`,article:`Artículo 14`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229`},
+  {n:15,prompt:`¿Se considera discriminación seleccionar a las personas por oposición para trabajar en la Administración?`,options:[`No, porque todas las personas pueden estudiar y prepararse para presentarse con igualdad.`,`Sí que es discriminación porque la Administración pone las normas según le interesa a ella.`,`Sí que hay discriminación porque es muy difícil aprobarlas.`],answer:`A`,explanation:`La selección por oposición se basa en los principios de igualdad, mérito y capacidad, y no constituye discriminación.`,law:`Constitución Española y Ley 4/2021 de Función Pública Valenciana`,article:`Artículos 23.2 y 103.3 CE; artículo 52 y siguientes Ley 4/2021`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-2021-8880`},
+  {n:16,prompt:`El Estatuto de Autonomía de la Comunitat Valenciana dice que la Generalitat defenderá:`,options:[`La igualdad de oportunidades de las personas con discapacidad y sus familias.`,`Que todas las personas españolas sean iguales ante la ley.`,`La igualdad de oportunidades para todas las personas que quieran trabajar.`],answer:`A`,explanation:`El Estatuto de Autonomía de la Comunitat Valenciana establece que la Generalitat defenderá la igualdad de oportunidades de las personas con discapacidad y sus familias.`,law:`Estatuto de Autonomía de la Comunitat Valenciana`,article:`Artículo 10`,url:`https://www.boe.es/eli/es/lo/1982/07/01/5/con`},
+  {n:17,prompt:`Indique cuál de las siguientes opciones es uno de los grandes grupos de montañas que hay en la Comunitat Valenciana:`,options:[`El Sistema Ibérico está al norte y oeste. En este grupo de montañas está el Cerro Calderón, que es la montaña más alta de la Comunitat.`,`El Sistema Bético está al este. En este grupo está la sierra de Aitana y la sierra de Crevillent.`,`El Sistema Cantábrico está al sur. En este grupo está el Mulhacén que es el pico más alto de la península ibérica.`],answer:`A`,explanation:`El Sistema Ibérico se encuentra al norte y oeste de la Comunitat Valenciana, y en él se halla el Cerro Calderón, la cima más alta de la Comunitat. El Sistema Bético está al sur, no al este; el Mulhacén está en Sierra Nevada (Sistema Bético), no en el Cantábrico.`,law:`Conocimiento de geografía`,article:`Sin artículo legal específico`,url:``},
+  {n:18,prompt:`Señale la respuesta correcta respecto a la población de la Comunitat Valenciana:`,options:[`Más de 7 millones de personas viven en la Comunitat Valenciana.`,`En las zonas de interior hay más densidad de población que en las zonas de costa.`,`De cada 100 personas que viven en nuestra Comunitat, 51 son mujeres y 49 son hombres.`],answer:`C`,explanation:`La población de la Comunitat Valenciana ronda los 5 millones de habitantes (no más de 7). La densidad es mayor en la costa que en el interior. La proporción aproximada es 51 mujeres y 49 hombres por cada 100.`,law:`Conocimiento de geografía y demografía`,article:`Sin artículo legal específico`,url:``},
+  {n:19,prompt:`Señale cuál de las siguientes opciones es correcta en relación con la historia de la Comunitat Valenciana:`,options:[`El 9 de octubre de 1238 es el día del nacimiento del Rey Jaume I, que conquistó la ciudad de Valencia. Por eso el 9 de octubre es el Día de la Comunitat Valenciana.`,`La Comunitat Valenciana nace en 1982 cuando se aprueba su Estatuto de Autonomía.`,`La Dama de Elche y el Guerrero de Moixent son las obras de arte más importantes que realizaron los musulmanes.`],answer:`B`,explanation:`La Comunitat Valenciana se constituye como comunidad autónoma en 1982 con la aprobación de su Estatuto de Autonomía (LO 5/1982). El 9 de octubre de 1238 es la fecha de la conquista de Valencia por Jaume I, no su nacimiento. La Dama de Elche y el Guerrero de Moixent son obras íberas, no musulmanas.`,law:`Ley Orgánica 5/1982, Estatuto de Autonomía`,article:`Artículo 1`,url:`https://www.boe.es/eli/es/lo/1982/07/01/5/con`},
+  {n:20,prompt:`Señale la respuesta correcta sobre la prevención de riesgos laborales:`,options:[`La Ley de Prevención de Riesgos Laborales se aprobó en el año 2005.`,`Todas las empresas y las administraciones públicas deben estudiar cuáles son los riesgos laborales que hay para sus trabajadores. Así podrán hacer un buen plan de prevención de riesgos laborales.`,`Un riesgo laboral es la posibilidad de que un trabajador sufra un accidente, pero no un problema de salud como consecuencia de su trabajo.`],answer:`B`,explanation:`La Ley 31/1995, de Prevención de Riesgos Laborales, obliga a evaluar los riesgos y planificar la actividad preventiva. Se aprobó en 1995, no en 2005. El riesgo laboral incluye también problemas de salud.`,law:`Ley 31/1995, de Prevención de Riesgos Laborales`,article:`Artículo 16`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292`},
+  {n:21,prompt:`Los primeros auxilios son los cuidados que se dan inmediatamente a una persona que tiene un accidente o una enfermedad de repente. Es importante conocer la regla PAS. ¿Cuáles son sus 3 pasos? (Señale la respuesta correcta.)`,options:[`Paso 1: P de Proporcionar ayuda, Paso 2: A de Anunciar y Paso 3: S de Salvar.`,`Paso 1: P de Proteger, Paso 2: A de Avisar y Paso 3: S de Socorrer.`,`Paso 1: P de Parar, Paso 2: A de Arrincanar y Paso 3: S de Saltar.`],answer:`B`,explanation:`La regla PAS significa Proteger, Avisar y Socorrer.`,law:`Conocimiento de primeros auxilios`,article:`Sin artículo legal específico`,url:``},
+  {n:22,prompt:`¿Qué es la soberanía nacional?`,options:[`Que el Estado puede tomar en el territorio nacional decisiones que nos afectan a los españoles.`,`Que la nación es libre respecto de otros países.`,`Que el poder de las instituciones proviene del pueblo español.`],answer:`C`,explanation:`La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado (artículo 1.2 CE).`,law:`Constitución Española`,article:`Artículo 1.2`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229`},
+  {n:23,prompt:`¿Quién puede anular las leyes contrarias a la Constitución Española?`,options:[`El Gobierno.`,`El Tribunal Constitucional.`,`Las Cortes Generales.`],answer:`B`,explanation:`El Tribunal Constitucional es el intérprete supremo de la Constitución y puede declarar la inconstitucionalidad y nulidad de las leyes contrarias a ella.`,law:`Constitución Española y Ley Orgánica 2/1979 del Tribunal Constitucional`,article:`Artículo 161 CE`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709`},
+  {n:24,prompt:`En la Constitución Española, ¿se reconoce el derecho a la herencia?`,options:[`No, se reconoce en el testamento.`,`Sí, es un derecho reconocido en la Constitución.`,`No, dependerá de si hay bienes que repartir y herederos para recibirlos.`],answer:`B`,explanation:`El artículo 33.1 de la Constitución reconoce el derecho a la propiedad privada y a la herencia.`,law:`Constitución Española`,article:`Artículo 33.1`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229`},
+  {n:25,prompt:`¿En qué grupo de montañas está la sierra de Aitana?`,options:[`En el sistema Bético.`,`En el sistema Mediterráneo.`,`En el sistema Ibérico.`],answer:`A`,explanation:`La sierra de Aitana forma parte del Sistema Bético, en la provincia de Alicante.`,law:`Conocimiento de geografía`,article:`Sin artículo legal específico`,url:``},
+  {n:26,prompt:`¿Cuál es el sector económico que tiene más actividad en la Comunitat Valenciana?`,options:[`El sector industrial.`,`El sector primario.`,`El sector servicios.`],answer:`C`,explanation:`En la Comunitat Valenciana, el sector servicios es el que aporta mayor actividad económica y empleo.`,law:`Conocimiento de economía`,article:`Sin artículo legal específico`,url:``},
+  {n:27,prompt:`En la Comunitat Valenciana ¿dónde están la mayoría de los humedales?`,options:[`En las zonas de interior.`,`En las zonas costeras.`,`En las zonas frías de montaña.`],answer:`B`,explanation:`La mayoría de los humedales de la Comunitat Valenciana se localizan en zonas costeras (albuferas, marjales, salinas).`,law:`Conocimiento de geografía`,article:`Sin artículo legal específico`,url:``},
+  {n:28,prompt:`En la comunicación ¿qué significa el contexto?`,options:[`Es la situación en la cual se produce la comunicación.`,`Es lo que se encuentra escrito en el texto de un documento.`,`Es el medio que se usa para dar el mensaje.`],answer:`A`,explanation:`El contexto es la situación o circunstancias en las que se produce la comunicación y que influyen en su interpretación.`,law:`Conocimiento de comunicación`,article:`Sin artículo legal específico`,url:``},
+  {n:29,prompt:`¿Qué es el silencio en negativo?`,options:[`Es cuando escuchas con atención y silencio.`,`Es cuando la persona espera tu respuesta, pero te quedas callado sin dar una explicación.`,`Cuando puedes decir "entiendo" o "de acuerdo".`],answer:`B`,explanation:`El silencio negativo se produce cuando la persona espera una respuesta y no se da explicación, lo que puede interpretarse como falta de atención o desinterés.`,law:`Conocimiento de habilidades comunicativas`,article:`Sin artículo legal específico`,url:``},
+  {n:30,prompt:`¿Cuáles de las siguientes opciones es una función del personal subalterno de la Administración?`,options:[`Controlar que todo el mundo se sienta en su lugar de trabajo.`,`Avisar que se ha terminado la jornada de trabajo.`,`Controlar el acceso a las oficinas, informar y atender a las personas.`],answer:`C`,explanation:`Entre las funciones del personal subalterno están el control de accesos, la información y atención al público, así como tareas de apoyo administrativo y reprografía.`,law:`Conocimiento de funciones de subalternos`,article:`Sin artículo legal específico`,url:``}
+];
+
+// Moderado 35/24: 20 preguntas.
+// Correspondencia con Leve: 1,3,4,5,6,7,9,11,12,13,14,15,18,22,23,24,25,26,27,30
+const moderadoMap = [1,3,4,5,6,7,9,11,12,13,14,15,18,22,23,24,25,26,27,30];
+const moderadoAnswers = ['C','C','B','B','C','C','A','B','C','B','B','A','C','C','B','B','A','C','B','C'];
+
+const moderadoQuestions = moderadoMap.map((leveN, idx) => {
+  const q = leveQuestions.find(x => x.n === leveN);
+  return { ...q, n: idx + 1, answer: moderadoAnswers[idx] };
+});
+
+let modality = 'leve';
+let currentQuestions = [];
+let answers = {};
+let currentPage = 0;
+const pageSize = 10;
+let timerSeconds = 90 * 60;
+let timerInterval = null;
+let timerRunning = false;
+let finished = false;
+
+const $ = (id) => document.getElementById(id);
+const letters = ['A','B','C','D'];
+
+function esc(value){return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
+
+function getQuestionsForModality(mod) {
+  return mod === 'moderado' ? moderadoQuestions.slice() : leveQuestions.slice();
+}
+
+function getOfficialTime(mod) {
+  return mod === 'moderado' ? 75 * 60 : 90 * 60;
+}
+
+function updateModalityUI() {
+  const isLeve = modality === 'leve';
+  $('btnLeve').classList.toggle('active', isLeve);
+  $('btnModerado').classList.toggle('active', !isLeve);
+  const total = currentQuestions.length;
+  $('modalityPill').textContent = isLeve
+    ? `Modalidad: Límite o Leve · ${total} preguntas`
+    : `Modalidad: Moderado · ${total} preguntas`;
+  $('timePill').textContent = isLeve
+    ? `Tiempo oficial: 90 minutos`
+    : `Tiempo oficial: 75 minutos`;
+  $('totalPill').textContent = `Preguntas evaluables: ${total}`;
+  $('timerOfficialLabel').textContent = isLeve
+    ? `Duración indicada en el examen oficial: 90 minutos`
+    : `Duración indicada en el examen oficial: 75 minutos`;
+}
+
+function setModality(mod) {
+  modality = mod;
+  currentQuestions = getQuestionsForModality(mod);
+  answers = {};
+  currentPage = 0;
+  finished = false;
+  resetTimer();
+  updateModalityUI();
+  render();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function linkFor(q){
+  if(!q.url) return '';
+  return `<a href="${esc(q.url)}" target="_blank" rel="noopener">Consultar texto normativo ↗</a>`;
+}
+
+function noteMarkup(q){
+  if(!q.note) return '';
+  return `<div class="note">${esc(q.note)}</div>`;
+}
+
+function feedbackMarkup(q, selected){
+  const isCorrect = selected === q.answer;
+  const label = isCorrect ? '¡Respuesta correcta!' : 'Respuesta incorrecta';
+  const lawPart = q.url
+    ? `<a class="law" href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.law)}</a>`
+    : `<span class="law">${esc(q.law)}</span>`;
+  return `<div class="feedback ${isCorrect?'good':'bad'}"><h3>${label} · La plantilla indica ${q.answer}</h3><p>${esc(q.explanation)}</p>${lawPart}<div class="article">${esc(q.article)}</div><p>${linkFor(q)}</p>${noteMarkup(q)}</div>`;
+}
+
+function renderQuestion(q){
+  const selected = answers[q.n] || '';
+  let opts = q.options.map((opt,i)=>{
+    const l=letters[i];
+    let cls='option';
+    if(selected===l) cls+=' selected';
+    if(selected && q.answer===l) cls+=' correct';
+    if(selected===l && selected!==q.answer) cls+=' incorrect';
+    return `<label class="${cls}" for="q${q.n}${l}"><input type="radio" name="q${q.n}" id="q${q.n}${l}" value="${l}" ${selected===l?'checked':''} ${finished?'disabled':''}><span class="letter">${l})</span><span>${esc(opt)}</span></label>`;
+  }).join('');
+  const feedback = selected ? feedbackMarkup(q,selected) : '';
+  return `<article class="panel question" id="question-${q.n}"><div class="qhead"><div class="qnum">${q.n}</div><div class="qbody"><h2>${esc(q.prompt)}</h2><div class="options">${opts}</div>${feedback}</div></div></article>`;
+}
+
+function counts(){
+  const total = currentQuestions.length;
+  const done = Object.keys(answers).length;
+  const correct = currentQuestions.filter(q => answers[q.n] === q.answer).length;
+  const wrong = done - correct;
+  const pending = total - done;
+  return {done,correct,wrong,pending,total,accuracy:done?Math.round(correct/done*100)+'%':'—'};
+}
+
+function renderStats(){
+  const c=counts();
+  $('statAnswered').textContent=c.done;
+  $('statCorrect').textContent=c.correct;
+  $('statWrong').textContent=c.wrong;
+  $('statPending').textContent=c.pending;
+  $('accuracy').textContent=c.accuracy;
+  $('answeredLabel').textContent=`${c.done} de ${c.total} respondidas`;
+  $('progress').style.width=(c.total ? (c.done/c.total*100) : 0)+'%';
+}
+
+function renderPages(){
+  const pages=Math.ceil(currentQuestions.length/pageSize);
+  $('pageButtons').innerHTML=Array.from({length:pages},(_,i)=>`<button class="pagebtn ${i===currentPage?'active':''}" type="button" data-page="${i}" aria-label="Ir a la página ${i+1}">${i+1}</button>`).join('');
+  $('pageButtons').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>goPage(Number(b.dataset.page))));
+}
+
+function render(){
+  const totalPages = Math.ceil(currentQuestions.length / pageSize);
+  if (currentPage >= totalPages) currentPage = Math.max(0, totalPages - 1);
+  const start=currentPage*pageSize;
+  const end=Math.min(start+pageSize,currentQuestions.length);
+  $('pageTitle').textContent=`Página ${currentPage+1} de ${totalPages} · Preguntas ${start+1}–${end}`;
+  $('questionList').innerHTML=currentQuestions.slice(start,end).map(renderQuestion).join('');
+  $('questionList').querySelectorAll('input[type=radio]').forEach(input=>input.addEventListener('change',()=>{
+    if(finished) return;
+    const qn=Number(input.name.slice(1));
+    answers[qn]=input.value;
+    render();renderStats();
+    const target=$(`question-${qn}`); if(target) target.scrollIntoView({block:'nearest',behavior:'smooth'});
+  }));
+  $('prevBtn').disabled=currentPage===0;
+  $('nextBtn').disabled=currentPage===totalPages-1;
+  renderPages();renderStats();
+  if(finished) $('nextBtn').disabled=true;
+}
+
+function goPage(page){
+  const totalPages = Math.ceil(currentQuestions.length / pageSize);
+  currentPage=Math.max(0,Math.min(page,totalPages-1));
+  $('summary').classList.remove('show');
+  render();window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function finishTest(){
+  finished=true;
+  if(timerInterval){clearInterval(timerInterval);timerInterval=null;timerRunning=false;}
+  render();
+  const c=counts();
+  const pct=Math.round(c.correct/c.total*100);
+  const missing=currentQuestions.filter(q=>!answers[q.n]).map(q=>q.n);
+  $('summary').innerHTML=`<h2>Resultado del examen</h2><div class="result-big">${c.correct} / ${c.total}</div><p>Has respondido correctamente ${c.correct} de las ${c.total} preguntas (${pct}%). ${c.pending?`Te han quedado ${c.pending} sin responder.`:'Has contestado todas las preguntas.'}</p><div class="result-grid"><div class="result-box"><strong>${c.correct}</strong><span>Correctas</span></div><div class="result-box"><strong>${c.wrong}</strong><span>Incorrectas</span></div><div class="result-box"><strong>${c.pending}</strong><span>En blanco</span></div><div class="result-box"><strong>${c.total}</strong><span>Totales</span></div></div>${missing.length?`<p><strong>Sin responder:</strong> ${missing.join(', ')}.</p>`:''}<p class="small">Resultado de práctica calculado sin penalización por errores. No equivale necesariamente al sistema oficial de calificación.</p><div class="navgroup"><button class="btn" id="reviewBtn" type="button">Revisar preguntas</button><button class="btn primary" id="restartBtn" type="button">Repetir el test</button></div>`;
+  $('summary').classList.add('show');
+  $('reviewBtn').addEventListener('click',()=>{finished=false;render();$('summary').classList.remove('show');window.scrollTo({top:0,behavior:'smooth'});});
+  $('restartBtn').addEventListener('click',()=>{Object.keys(answers).forEach(k=>delete answers[k]);finished=false;currentPage=0;resetTimer();$('summary').classList.remove('show');render();window.scrollTo({top:0,behavior:'smooth'});});
+  $('summary').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function formatTime(seconds){const m=Math.floor(seconds/60),s=seconds%60;return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;}
+function updateTimer(){
+  $('timer').textContent=formatTime(timerSeconds);
+  if(timerSeconds===0){
+    $('timerStatus').textContent='Tiempo agotado. Puedes finalizar el test o revisar las preguntas.';
+    if(timerInterval){clearInterval(timerInterval);timerInterval=null;}
+    timerRunning=false;$('timerStart').textContent='Iniciar';
+  }
+}
+function timerStart(){
+  if(timerRunning||timerSeconds===0) return;
+  timerRunning=true;$('timerStart').textContent='Pausar';$('timerStatus').textContent='Cronómetro en marcha.';
+  timerInterval=setInterval(()=>{if(!timerRunning)return;timerSeconds=Math.max(0,timerSeconds-1);updateTimer();if(timerSeconds===0){timerRunning=false;$('timerStart').textContent='Iniciar';}},1000);
+}
+function resetTimer(){
+  if(timerInterval){clearInterval(timerInterval);timerInterval=null;}
+  timerRunning=false;
+  timerSeconds=getOfficialTime(modality);
+  $('timerStart').textContent='Iniciar';
+  $('timerStatus').textContent='El cronómetro es opcional; empieza cuando estés preparado.';
+  updateTimer();
+}
+
+$('prevBtn').addEventListener('click',()=>goPage(currentPage-1));
+$('nextBtn').addEventListener('click',()=>goPage(currentPage+1));
+$('finishBtn').addEventListener('click',finishTest);
+$('timerStart').addEventListener('click',()=>{if(timerRunning){timerRunning=false;$('timerStart').textContent='Continuar';$('timerStatus').textContent='Cronómetro pausado.';}else{timerStart();}});
+$('timerReset').addEventListener('click',resetTimer);
+$('btnLeve').addEventListener('click',()=>setModality('leve'));
+$('btnModerado').addEventListener('click',()=>setModality('moderado'));
+
+currentQuestions = getQuestionsForModality(modality);
+updateModalityUI();
+resetTimer();
+render();
+</script>
+</body>
+</html>
