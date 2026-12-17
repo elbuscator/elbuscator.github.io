@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14253d">
+<meta name="description" content="Test interactivo del examen de Subalternos GVA, Convocatoria 79/25. Modalidades Límite o Leve (30 preguntas) y Moderado (20 preguntas), con retroalimentación y referencias normativas.">
+<title>Subalternos GVA | Oposiciones y Bolsa · Examen 79/25</title>
+<style>
+:root{--ink:#17243a;--muted:#66748a;--navy:#14253d;--blue:#2763a6;--sky:#eaf2fb;--paper:#f4f7fb;--line:#dce4ef;--green:#16784b;--green-bg:#e9f7ef;--red:#b64040;--red-bg:#fff0ef;--amber:#8b5d10;--amber-bg:#fff7e6;--yellow:#ffdc70;--yellow-soft:#fff5d5;--white:#fff;--shadow:0 12px 34px rgba(25,45,75,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--blue)}.top{background:var(--navy);color:#fff;padding:22px max(20px,calc((100vw - 1060px)/2)) 27px}.hero{max-width:1060px;margin:auto}.hero-topline{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:20px}.brand{font-weight:850;letter-spacing:.055em;font-size:.86rem;color:#d9e5f5}.back-home{display:inline-flex;align-items:center;gap:7px;padding:8px 15px;border-radius:999px;background:var(--yellow);color:#14253d;font-size:.84rem;font-weight:850;text-decoration:none;white-space:nowrap;transition:background .2s,transform .2s}.back-home:hover{background:#ffe89e;transform:translateY(-2px)}.eyebrow{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;color:#b8cce8;font-weight:800;margin:10px 0 4px}.top h1{font-size:clamp(1.7rem,4vw,2.55rem);line-height:1.13;margin:0 0 10px}.top p{margin:0;color:#d4dfef;max-width:820px}.meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}.pill{border:1px solid #536a88;background:#203653;color:#f5f8fc;padding:6px 11px;border-radius:999px;font-size:.84rem}
+.modality-picker{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.modality-btn{border:1px solid #536a88;background:#203653;color:#f5f8fc;padding:10px 16px;border-radius:999px;font:inherit;font-weight:800;cursor:pointer;transition:background .2s,border-color .2s}.modality-btn:hover{background:#2c4a6e}.modality-btn.active{background:var(--yellow);color:#14253d;border-color:var(--yellow)}
+.community-strip{max-width:1060px;margin:18px auto 0;padding:0 18px;display:grid;grid-template-columns:1fr 1fr;gap:13px}.community-card{display:flex;align-items:center;gap:13px;padding:15px 17px;border-radius:16px;background:var(--yellow-soft);border:1px solid #f0d47a;color:#25324a;text-decoration:none;box-shadow:0 7px 20px rgba(25,45,75,.06);transition:transform .18s,box-shadow .18s}.community-card:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(25,45,75,.10)}.community-icon{width:42px;height:42px;display:grid;place-items:center;flex:0 0 42px;border-radius:13px;background:var(--yellow);font-size:1.3rem}.community-copy{min-width:0;flex:1}.community-copy strong{display:block;color:#182941;font-size:.95rem}.community-copy span{display:block;color:#66572f;font-size:.81rem;line-height:1.35;margin-top:2px}.community-action{font-size:.82rem;font-weight:850;color:#654710;white-space:nowrap}.wrap{max-width:1060px;margin:23px auto 60px;padding:0 18px}.layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:20px;align-items:start}.main{min-width:0}.panel,.sidecard{background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow)}.intro{padding:18px 20px;margin-bottom:16px}.intro strong{color:var(--navy)}.intro p{margin:0;color:var(--muted)}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;flex-wrap:wrap}.page-title{font-weight:800;color:var(--navy)}.progress-wrap{height:8px;background:#e2e9f2;border-radius:30px;overflow:hidden;margin:12px 0 18px}.progress{height:100%;width:0;background:linear-gradient(90deg,#2c72b9,#4a9b91);transition:width .2s}.question{padding:20px 21px;margin:0 0 14px;scroll-margin-top:14px}.qhead{display:flex;align-items:flex-start;gap:12px}.qnum{flex:0 0 38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--sky);color:var(--blue);font-weight:850}.qbody{min-width:0;flex:1}.qbody h2{font-size:1.03rem;line-height:1.5;margin:3px 0 15px;font-weight:720}.options{display:grid;gap:9px}.option{display:flex;gap:11px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;padding:12px 13px;background:#fff;cursor:pointer;transition:border-color .15s,background .15s}.option:hover{border-color:#9bb8d7;background:#f8fbff}.option input{margin:4px 0 0;accent-color:var(--blue);flex:0 0 auto;transform:scale(1.08)}.letter{font-weight:850;color:#586982;min-width:19px}.option.selected{border-color:#80a8d1;background:#eff6ff}.option.correct{border-color:#8ec4a5;background:var(--green-bg)}.option.incorrect{border-color:#e1a09a;background:var(--red-bg)}.feedback{margin:15px 0 0 50px;padding:14px 15px;border-radius:12px;border:1px solid var(--line);background:#f7f9fc}.feedback.good{border-color:#b9ddc7;background:var(--green-bg)}.feedback.bad{border-color:#efc0bc;background:var(--red-bg)}.feedback h3{margin:0 0 6px;font-size:.94rem}.feedback p{margin:5px 0;font-size:.92rem}.law{display:inline-block;font-weight:800;color:var(--navy);margin:7px 0 2px}.article{font-weight:850;color:#305a85}.note{margin-top:9px;padding:10px 12px;border-left:3px solid #d5a548;background:var(--amber-bg);border-radius:7px;font-size:.88rem;color:#654914}.note a{font-weight:750}.nav{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:18px 0 0}.navgroup{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--navy);padding:10px 15px;font:inherit;font-weight:700;cursor:pointer}.btn:hover{border-color:#9bb8d7;background:#f7fbff}.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}.btn.primary:hover{background:#1e538e}.btn:disabled{opacity:.42;cursor:not-allowed}.pages{display:flex;gap:6px;flex-wrap:wrap}.pagebtn{border:1px solid var(--line);background:#fff;color:#57677d;border-radius:9px;padding:8px 11px;cursor:pointer;font-weight:700}.pagebtn.active{background:var(--navy);border-color:var(--navy);color:#fff}.side{position:sticky;top:15px;display:grid;gap:14px}.sidecard{padding:17px}.sidecard h2{font-size:.98rem;margin:0 0 12px;color:var(--navy)}.stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}.stat{background:#f4f7fb;border-radius:12px;padding:11px}.stat strong{display:block;font-size:1.35rem;color:var(--navy);line-height:1.2}.stat span{font-size:.77rem;color:var(--muted)}.timer{font-size:1.8rem;letter-spacing:.05em;font-weight:850;text-align:center;margin:10px 0;color:var(--navy);font-variant-numeric:tabular-nums}.timer-actions{display:flex;gap:7px}.timer-actions .btn{flex:1;padding:8px 6px;font-size:.82rem}.small{font-size:.83rem;color:var(--muted)}.key-progress{display:flex;justify-content:space-between;gap:8px;font-size:.85rem;color:var(--muted);margin:8px 0 5px}.summary{display:none;margin-top:20px;padding:22px}.summary.show{display:block}.summary h2{margin:0 0 8px;color:var(--navy)}.result-big{font-size:2.5rem;font-weight:900;color:var(--blue);line-height:1.1;margin:10px 0}.result-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}.result-box{padding:13px;border-radius:12px;background:#f2f6fb}.result-box strong{display:block;font-size:1.4rem}.footer{border-top:1px solid var(--line);margin-top:32px;padding:18px 2px;color:var(--muted);font-size:.84rem}.footer a{color:var(--blue)}.footer p{margin:8px 0}.subtle{font-size:.82rem;color:var(--muted)}
+@media(max-width:850px){.layout{grid-template-columns:1fr}.side{position:static;grid-template-columns:repeat(2,minmax(0,1fr))}.sidecard:last-child{grid-column:1/-1}}
+@media(max-width:650px){.community-strip{grid-template-columns:1fr;margin-top:14px;gap:9px}.community-card{padding:13px 14px}.community-action{font-size:.78rem}}
+@media(max-width:560px){.top{padding:19px 18px 23px}.hero-topline{align-items:flex-start;flex-direction:column;gap:12px;margin-bottom:17px}.wrap{margin:17px auto 38px;padding:0 12px}.question{padding:16px 14px}.qhead{gap:9px}.qnum{flex-basis:33px;height:33px;border-radius:10px}.qbody h2{font-size:.97rem}.option{padding:10px}.feedback{margin-left:0}.side{grid-template-columns:1fr}.sidecard:last-child{grid-column:auto}.result-grid{grid-template-columns:1fr 1fr}.nav{align-items:stretch}.navgroup{width:100%}.navgroup .btn{flex:1}.pages{justify-content:center;width:100%}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="hero">
+    <div class="hero-topline">
+      <div class="brand">SUBALTERNOS GVA</div>
+      <a href="../index.html" class="back-home">← Volver a Subalternos GVA</a>
+    </div>
+    <div class="eyebrow">Área de prácticas · Proceso de estabilización</div>
+    <h1>Convocatoria 79/25</h1>
+    <p>Ejercicio único de acceso a la Agrupación Profesional Funcionarial de Subalternos de la Administración de la Generalitat. Turno libre de personas con discapacidad intelectual. Elige la modalidad y practica con retroalimentación y referencia normativa.</p>
+    <div class="meta">
+      <span class="pill" id="modalityPill">Modalidad: Límite o Leve · 30 preguntas</span>
+      <span class="pill" id="timePill">Tiempo oficial: 90 minutos</span>
+      <span class="pill" id="totalPill">Preguntas evaluables: 30</span>
+    </div>
+    <div class="modality-picker" role="group" aria-label="Selecciona la modalidad">
+      <button class="modality-btn active" id="btnLeve" type="button">Límite o Leve · 30 preguntas</button>
+      <button class="modality-btn" id="btnModerado" type="button">Moderado · 20 preguntas</button>
+    </div>
+  </div>
+</header>
+<section class="community-strip" aria-label="Comunidad y apoyo al proyecto">
+  <a class="community-card" href="https://www.facebook.com/groups/subalternosgva" target="_blank" rel="noopener">
+    <span class="community-icon" aria-hidden="true">👥</span>
+    <span class="community-copy"><strong>Únete al grupo de Facebook</strong><span>Comparte dudas, novedades y recursos con otras personas opositoras.</span></span>
+    <span class="community-action">Entrar ↗</span>
+  </a>
+  <a class="community-card" href="https://buymeacoffee.com/elbuscator" target="_blank" rel="noopener">
+    <span class="community-icon" aria-hidden="true">☕</span>
+    <span class="community-copy"><strong>Apoya el proyecto con un café</strong><span>Una pequeña aportación ayuda a mantener y ampliar estos materiales.</span></span>
+    <span class="community-action">Invitar ↗</span>
+  </a>
+</section>
+<main class="wrap">
+  <div class="layout">
+    <section class="main">
+      <div class="panel intro">
+        <p><strong>Cómo practicar:</strong> selecciona una respuesta en cada pregunta. La retroalimentación aparece al momento con la opción correcta y la referencia normativa o de conocimiento práctico que sirve de apoyo. Puedes cambiar de modalidad en cualquier momento desde los botones superiores.</p>
+      </div>
+      <div class="toolbar"><div class="page-title" id="pageTitle">Página 1 de 3 · Preguntas 1–10</div><div class="small" id="answeredLabel">0 de 30 respondidas</div></div>
+      <div class="progress-wrap" aria-label="Progreso del test"><div class="progress" id="progress"></div></div>
+      <div id="questionList"></div>
+      <div class="nav">
+        <div class="navgroup"><button class="btn" id="prevBtn" type="button">← Anterior</button><button class="btn primary" id="nextBtn" type="button">Siguiente →</button></div>
+        <div class="pages" id="pageButtons" aria-label="Páginas del examen"></div>
+      </div>
+      <section class="panel summary" id="summary" aria-live="polite"></section>
+      <div class="footer">
+        <strong>Sobre las referencias jurídicas.</strong> El test se basa en los cuestionarios y plantillas aportados. Cuando una pregunta es práctica y no identifica un precepto legal directo, se indica expresamente en lugar de inventar una referencia.
+        <p>Recurso de estudio no oficial. Algunas normas incluidas en preguntas de 2025 pueden haber cambiado posteriormente. Consulta siempre su versión vigente para preparar una convocatoria actual.</p>
+        <a href="https://www.facebook.com/groups/subalternosgva" target="_blank" rel="noopener">Grupo de Facebook Subalternos GVA</a> · <a href="https://buymeacoffee.com/elbuscator" target="_blank" rel="noopener">Invítame a un café ☕</a>
+      </div>
+    </section>
+    <aside class="side">
+      <div class="sidecard">
+        <h2>Tu progreso</h2>
+        <div class="stats">
+          <div class="stat"><strong id="statAnswered">0</strong><span>Respondidas</span></div>
+          <div class="stat"><strong id="statCorrect">0</strong><span>Correctas</span></div>
+          <div class="stat"><strong id="statWrong">0</strong><span>Incorrectas</span></div>
+          <div class="stat"><strong id="statPending">30</strong><span>Pendientes</span></div>
+        </div>
+        <div class="key-progress"><span>Aciertos sobre respondidas</span><strong id="accuracy">—</strong></div>
+      </div>
+      <div class="sidecard">
+        <h2>Simulación de tiempo</h2>
+        <div class="small" id="timerOfficialLabel">Duración indicada en el examen oficial</div>
+        <div class="timer" id="timer">90:00</div>
+        <div class="timer-actions"><button class="btn primary" id="timerStart" type="button">Iniciar</button><button class="btn" id="timerReset" type="button">Reiniciar</button></div>
+        <p class="small" id="timerStatus">El cronómetro es opcional; empieza cuando estés preparado.</p>
+      </div>
+      <div class="sidecard">
+        <h2>Navegación</h2>
+        <p class="small">El examen conserva las preguntas de la modalidad seleccionada. Puedes finalizar y ver el resultado cuando quieras.</p>
+        <button class="btn" style="width:100%" id="finishBtn" type="button">Finalizar y ver resultado</button>
+      </div>
+    </aside>
+  </div>
+</main>
+<script>
+const allQuestions = [
+  {n:1,prompt:`¿Qué es un convenio colectivo?`,options:[`Es un documento que recoge los acuerdos entre empresarios y trabajadores fruto de la negociación.`,`Es un instrumento de planificación plurianual en materia de personal y condiciones de trabajo del personal funcionario de la Generalitat Valenciana.`,`Es una norma con rango de ley sobre condiciones de trabajo que aprueba las Cortes Generales.`],answer:`A`,explanation:`Un convenio colectivo es un acuerdo negociado entre empresarios y trabajadores (o sus representantes) que regula las condiciones de trabajo. No es una norma con rango de ley ni un instrumento de planificación plurianual de personal funcionario.`,law:`Estatuto de los Trabajadores`,article:`Artículos 82 y siguientes`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430`},
+  {n:2,prompt:`¿El acuse de recibo en una carta certificada es importante para la Administración?`,options:[`Sí, porque la Administración debe saber en todo momento donde están las cartas certificadas.`,`Sí, porque pone la fecha, hora y lugar donde se ha entregado y los datos personales de quien lo ha enviado.`,`Sí, porque pone la fecha y la hora a la que se ha entregado y los datos personales de la persona que la ha recogido.`],answer:`C`,explanation:`El acuse de recibo acredita la fecha y hora de entrega y los datos de quien recibe, lo que proporciona constancia y prueba de la entrega. La opción A no es la función principal; la B confunde los datos del remitente.`,law:`Conocimiento práctico de correo certificado y normativa postal`,article:`Sin artículo legal específico en el enunciado; condiciones del servicio de carta certificada`,url:``},
+  {n:3,prompt:`Señala cuál es la respuesta correcta en relación con el pueblo íbero que habitó la Comunitat Valenciana.`,options:[`Sus habitantes se dedicaban sobre todo a la industria y la agricultura.`,`No tenían el mismo alfabeto que nosotros.`,`La Dama de Elche y el Guerrero de Morella son las obras de arte más importantes.`],answer:`B`,explanation:`Los íberos utilizaban un alfabeto propio, distinto al nuestro. Se dedicaban principalmente a la agricultura y ganadería, no a la industria. La Dama de Elche es íbera, pero la opción B es la afirmación correcta y más segura.`,law:`Conocimiento de cultura e historia valenciana`,article:`Sin artículo legal específico`,url:``},
+  {n:4,prompt:`¿Toda la correspondencia que recibe la Administración debe ser registrada?`,options:[`Sí, siempre.`,`No, alguna correspondencia no se tiene que registrar.`,`Sí, sobre todo los catálogos, revistas y periódicos.`],answer:`B`,explanation:`No toda la correspondencia debe registrarse; por ejemplo, publicaciones, catálogos, revistas y periódicos pueden no requerir registro. La normativa de procedimiento administrativo regula el registro de documentos.`,law:`Ley 39/2015, del Procedimiento Administrativo Común`,article:`Artículos 16 y 31`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565`},
+  {n:5,prompt:`¿Para qué sirven las Administraciones Públicas?`,options:[`Para hacer hospitales, carreteras y dar trabajo a todas las personas que lo necesiten.`,`Para aplicar las leyes y atender a la ciudadanía.`,`Para atender y proteger a los españoles.`],answer:`B`,explanation:`Las Administraciones Públicas sirven para aplicar las leyes y atender a la ciudadanía, conforme al interés general.`,law:`Constitución Española`,article:`Artículo 103.1`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229`},
+  {n:6,prompt:`La Sindicatura de Comptes:`,options:[`Se encarga de atender las quejas de la ciudadanía sobre los gastos de las administraciones públicas valencianas.`,`Se encarga de dar consejos sobre las normas que regulan la economía valenciana.`,`Se encarga de garantizar que el dinero público se ha utilizado para lo que tiene que gastarse y que no se ha gastado más de lo necesario.`],answer:`C`,explanation:`La Sindicatura de Comptes es el órgano de control externo de la Generalitat; fiscaliza la gestión económica y presupuestaria y garantiza el uso correcto de los fondos públicos.`,law:`Estatuto de Autonomía de la Comunitat Valenciana`,article:`Artículo 81`,url:`https://www.boe.es/eli/es/lo/1982/07/01/5/con`},
+  {n:7,prompt:`Dentro de la comunicación, la información que el emisor da al receptor se llama:`,options:[`El lenguaje.`,`El mensaje.`,`El código.`],answer:`B`,explanation:`En el proceso comunicativo, el mensaje es la información que el emisor transmite al receptor.`,law:`Conocimiento de comunicación`,article:`Sin artículo legal específico`,url:``},
+  {n:8,prompt:`¿Qué pasó el 25 de abril del 1707 durante la Guerra de Sucesión?`,options:[`Las tropas de Felipe ganaron al ejército de Carlos de Austria en la batalla de Almansa.`,`El ejército de los Reyes Católicos ganó al ejército de Carlos de Austria en la batalla de Almansa.`,`El ejército de Carlos de Austria ganó a las tropas de Jaime I en la batalla de Almansa.`],answer:`A`,explanation:`El 25 de abril de 1707, en la batalla de Almansa, las tropas de Felipe V (Borbón) derrotaron al ejército de Carlos de Austria. Este hecho tuvo consecuencias en la Guerra de Sucesión y en la supresión de los fueros.`,law:`Conocimiento histórico`,article:`Sin artículo legal específico`,url:``},
+  {n:9,prompt:`La Constitución Española dice que todas las personas españolas son iguales ante la ley, ¿qué quiere decir esto?`,options:[`Que la ley no puede imponer obligaciones a las personas.`,`Que todas las personas deben actuar siempre de la misma manera.`,`Que todas las personas tenemos los mismos derechos y las mismas obligaciones.`],answer:`C`,explanation:`La igualdad ante la ley significa que todas las personas son iguales y tienen los mismos derechos y obligaciones, sin discriminación.`,law:`Constitución Española`,article:`Artículo 14`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229`},
+  {n:10,prompt:`¿Cuáles son los principios sobre los que debe trabajar la Administración?`,options:[`Eficacia, jerarquía, descentralización, desconcentración y coordinación.`,`Eficacia, jerarquía, descentralización, rentabilidad y urgencia.`,`Eficiencia, jerarquía, descentralización, rentabilidad y supletoriedad.`],answer:`A`,explanation:`El artículo 103.1 de la Constitución establece que la Administración Pública sirve con objetividad a los intereses generales y actúa de acuerdo con los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho.`,law:`Constitución Española`,article:`Artículo 103.1`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229`},
+  {n:11,prompt:`Respecto a la igualdad en las administraciones públicas, indica la respuesta correcta:`,options:[`La Administración no puede favorecer el acceso al empleo público de las personas con discapacidad ya que iría en contra de la igualdad.`,`Para seleccionar a las personas que trabajan en la Administración se hacen oposiciones. Son exámenes o pruebas para elegir a las personas que están mejor preparadas.`,`Las personas que trabajan en la Administración son iguales entre sí. Tienen distintos derechos, pero siempre las mismas obligaciones.`],answer:`B`,explanation:`El acceso al empleo público se realiza mediante procesos selectivos (oposiciones, concursos) basados en los principios de igualdad, mérito y capacidad. La Administración puede adoptar medidas de acción positiva para favorecer la inclusión de personas con discapacidad.`,law:`Constitución Española y Ley 4/2021 de Función Pública Valenciana`,article:`Artículos 23.2 y 103.3 CE; artículo 52 y siguientes de la Ley 4/2021`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-2021-8880`},
+  {n:12,prompt:`¿Qué son las normas de protocolo?`,options:[`Las reglas de comportamiento que expresan el buen carácter y la amabilidad que debes tener con los compañeros de trabajo.`,`Las reglas de comportamiento necesarias para dar una buena imagen corporativa de la Administración, como por ejemplo llevar la tarjeta identificativa bien colocada.`,`Las reglas de comportamiento que debemos seguir para atender a los visitantes, es decir, el tratamiento que debes dar a las personas, como señor o señora.`],answer:`C`,explanation:`Las normas de protocolo regulan el tratamiento y la atención a los visitantes y autoridades, incluyendo cómo dirigirse a las personas (señor/señora, etc.) y guardar las formas en actos oficiales. La opción B se refiere más a imagen corporativa; la A a cortesía.`,law:`Conocimiento práctico de protocolo`,article:`Sin artículo legal específico`,url:``},
+  {n:13,prompt:`La Comunitat Valenciana tiene mucha riqueza cultural que han dejado los antiguos pueblos que vivían en nuestra tierra y por ello tenemos reconocidos:`,options:[`12 Patrimonios de la Humanidad, entre los que destacan el Misteri d'Elx, la Lonja de la Seda de Castellón, los Moros y Cristianos de Alcoy o el Tribunal de las Aguas.`,`12 Patrimonios de la Humanidad, entre los que destacan el arte rupestre, el Palmeral d'Elx, las Fallas o el Tribunal de las Aguas.`,`12 Patrimonios de la Humanidad, entre los que destacan el Desert de les Palmes de Castelló, les Fogueres de Sant Joan, la Lonja de la Seda de Alcoy o el Tribunal de las Aguas.`],answer:`B`,explanation:`La Comunitat Valenciana cuenta con 12 bienes declarados Patrimonio de la Humanidad por la UNESCO, entre ellos el arte rupestre del arco mediterráneo, el Palmeral de Elche, las Fallas y el Tribunal de las Aguas. La Lonja de la Seda está en Valencia, no en Castellón; los Moros y Cristianos de Alcoy no son Patrimonio de la Humanidad; el Desert de les Palmes no lo es.`,law:`Conocimiento cultural`,article:`Sin artículo legal específico`,url:``},
+  {n:14,prompt:`¿Qué tamaño de papel es el más utilizado en la Administración?`,options:[`DIN A4.`,`DIN A3.`,`DIN A2.`],answer:`A`,explanation:`El formato DIN A4 (210 × 297 mm) es el más utilizado en oficinas y administraciones públicas.`,law:`Norma técnica UNE-EN ISO 216`,article:`Formato A4: 210 × 297 mm`,url:``},
+  {n:15,prompt:`El pic i pala es:`,options:[`Una canción popular que es parte de la cultura valenciana.`,`Un juego popular que es parte de la cultura valenciana.`,`Una fiesta tradicional que es parte de la cultura valenciana.`],answer:`B`,explanation:`El "pic i pala" es un juego popular valenciano tradicional. No es una canción ni una fiesta.`,law:`Conocimiento cultural`,article:`Sin artículo legal específico`,url:``},
+  {n:16,prompt:`Para atender correctamente la correspondencia que recibe la Administración es necesario seguir los siguientes pasos:`,options:[`Recepción, clasificación, registro y envío.`,`Recepción, registro, clasificación y distribución.`,`Recepción, clasificación, ensobrado, franqueo y envío.`],answer:`B`,explanation:`El proceso de tratamiento de la correspondencia recibida comprende: recepción, registro, clasificación y distribución a las unidades correspondientes. El envío corresponde a la correspondencia saliente.`,law:`Conocimiento práctico de gestión documental`,article:`Sin artículo legal específico`,url:``},
+  {n:17,prompt:`El Tribunal Constitucional`,options:[`Es un tribunal ordinario y común que se enmarca en el Poder Judicial.`,`Es un tribunal ordinario que se encarga de dictar Leyes para mejorar la Constitución.`,`Es un tribunal especial, porque puede anular las leyes contrarias a la Constitución.`],answer:`C`,explanation:`El Tribunal Constitucional es un órgano constitucional especial, no integrado en el Poder Judicial, que entre otras funciones controla la constitucionalidad de las leyes y puede declarar su nulidad.`,law:`Constitución Española y Ley Orgánica 2/1979 del Tribunal Constitucional`,article:`Artículos 159 y siguientes CE`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709`},
+  {n:18,prompt:`¿Cómo se llama el lugar lateral donde se puede colocar papel en la fotocopiadora?`,options:[`Cajón auxiliar.`,`Bypass.`,`Alimentador.`],answer:`B`,explanation:`El bypass (o bandeja auxiliar lateral) es la entrada lateral de la fotocopiadora que permite introducir papel manualmente, por ejemplo de distinto tamaño o grosor. El alimentador es la bandeja superior para documentos.`,law:`Conocimiento práctico de reprografía`,article:`Sin artículo legal específico`,url:``},
+  {n:19,prompt:`¿Cuál de las siguientes indicaciones de seguridad debes seguir cuando uses máquinas de reprografía?`,options:[`Es obligatorio utilizar gafas especiales para proteger los ojos mientras haces fotocopias.`,`Mantener la habitación poco iluminada para un mejor fotocopiado.`,`Desconectar la máquina y dejarla enfriar si tienes que manipularla.`],answer:`C`,explanation:`Antes de manipular el interior de la máquina (por ejemplo, para atascos o mantenimiento), debe desconectarse y dejarla enfriar para evitar quemaduras o descargas. No es obligatorio usar gafas especiales ni mantener la habitación poco iluminada.`,law:`Conocimiento práctico de prevención de riesgos`,article:`Sin artículo legal específico`,url:``},
+  {n:20,prompt:`Para ser personal funcionario de carrera del subgrupo C2 en la Administración de la Generalitat es necesario:`,options:[`Tener el título de Bachiller.`,`Tener el título de Graduado en Educación Secundaria Obligatoria.`,`Tener el título de Técnico Superior en formación profesional.`],answer:`B`,explanation:`Para el subgrupo C2 se exige el título de Graduado en Educación Secundaria Obligatoria (ESO) o equivalente. El Bachiller corresponde al subgrupo C1; el Técnico Superior al subgrupo A2.`,law:`Ley 4/2021, de Función Pública Valenciana`,article:`Artículo 52 y siguientes`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-2021-8880`},
+  {n:21,prompt:`Son normas de cortesía:`,options:[`Saludar con respeto "Buenos días", "Buenas tardes".`,`Abrir y cerrar las puertas al final de la jornada laboral.`,`Mantener limpio y ordenado el uniforme de trabajo.`],answer:`A`,explanation:`Las normas de cortesía son pautas de comportamiento social como saludar, dar las gracias o pedir por favor. Abrir/cerrar puertas o mantener el uniforme limpio son normas de funcionamiento o imagen, no estrictamente de cortesía.`,law:`Conocimiento práctico de atención al público`,article:`Sin artículo legal específico`,url:``},
+  {n:22,prompt:`¿Cuántos colores de tóner hay en las fotocopiadoras?`,options:[`4 colores: negro, cian (azul), verde y magenta (rojo).`,`4 colores: negro, cian (azul), amarillo y magenta (rojo).`,`5 colores: negro, añil (azul), verde, amarillo y magenta (rojo).`],answer:`B`,explanation:`La impresión en color utiliza el modelo CMYK: cian (azul), magenta (rojo), amarillo (yellow) y negro (key). Son cuatro colores.`,law:`Conocimiento práctico de reprografía`,article:`Sin artículo legal específico`,url:``},
+  {n:23,prompt:`Indica la respuesta correcta respecto a las Cortes Generales:`,options:[`Están formadas por el Congreso de los Diputados y el Senado.`,`El Senado elige al Presidente del Gobierno.`,`Están formadas por el Congreso de los Diputados, el Consejo de Ministros y el Senado.`],answer:`A`,explanation:`Las Cortes Generales están formadas por el Congreso de los Diputados y el Senado (artículo 66.1 CE). El Presidente del Gobierno es investido por el Congreso de los Diputados, no por el Senado.`,law:`Constitución Española`,article:`Artículo 66.1`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229`},
+  {n:24,prompt:`¿Cuál de las siguientes indicaciones de seguridad debes seguir cuando tengas que levantar cosas muy pesadas?`,options:[`Mantener la espalda recta.`,`Alejar la carga del cuerpo para que sea más fácil de mover.`,`Juntar los pies para concentrar la fuerza.`],answer:`A`,explanation:`Al levantar cargas pesadas debe mantenerse la espalda recta, flexionar las rodillas, acercar la carga al cuerpo y separar los pies para tener estabilidad. Alejar la carga o juntar los pies aumenta el riesgo de lesión.`,law:`Prevención de riesgos laborales; buenas prácticas de manipulación manual de cargas`,article:`Sin artículo legal específico en el enunciado`,url:``},
+  {n:25,prompt:`El reciclaje es muy importante para proteger el medio ambiente, ¿dónde tirarías una botella de plástico vacía?`,options:[`Al cubo azul.`,`Al cubo verde.`,`Al cubo amarillo.`],answer:`C`,explanation:`En España, los envases de plástico, latas y briks van al contenedor amarillo. El azul es para papel y cartón; el verde para vidrio.`,law:`Conocimiento de reciclaje y medio ambiente`,article:`Sin artículo legal específico`,url:``},
+  {n:26,prompt:`¿Cuál de los siguientes NO es un envío postal?`,options:[`Correos electrónicos.`,`Envíos de publicidad directa.`,`Paquetes postales.`],answer:`A`,explanation:`El correo electrónico no es un envío postal, sino un medio de comunicación digital. La publicidad directa y los paquetes postales sí son envíos postales.`,law:`Conocimiento práctico de servicios postales`,article:`Sin artículo legal específico`,url:``},
+  {n:27,prompt:`Cuando trabajas con correspondencia tienes que conocer los siguientes conceptos. Indica la definición correcta.`,options:[`Remitente: es la persona o la Administración que recibe el envío.`,`Envío postal: es el envío de la correspondencia, como cartas, paquetes postales, libros.`,`Operador postal: es la empresa que transporta la correspondencia desde el destinatario hasta el remitente.`],answer:`B`,explanation:`El remitente es quien envía; el destinatario quien recibe. El operador postal transporta desde el remitente hasta el destinatario. El envío postal comprende cartas, paquetes, libros, etc.`,law:`Conocimiento práctico de servicios postales`,article:`Sin artículo legal específico`,url:``},
+  {n:28,prompt:`Según la constitución, ¿qué instituciones gobiernan las provincias?`,options:[`Las diputaciones provinciales.`,`Las consellerias provinciales.`,`Los ayuntamientos provinciales.`],answer:`A`,explanation:`Según el artículo 141.2 de la Constitución, el gobierno y la administración autónoma de las provincias estarán encomendados a Diputaciones u otras Corporaciones de carácter representativo.`,law:`Constitución Española`,article:`Artículo 141.2`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229`},
+  {n:29,prompt:`¿Quién elige a los Consellers?`,options:[`Les Corts.`,`El Consell.`,`El President o la Presidenta de la Generalitat.`],answer:`C`,explanation:`Los Consellers son nombrados y separados por el President de la Generalitat, conforme al artículo 29.1 de la Ley 5/1983, del Consell, y al Estatuto de Autonomía.`,law:`Ley 5/1983, del Consell`,article:`Artículo 29.1`,url:`https://www.boe.es/buscar/act.php?id=BOE-A-1984-3460`},
+  {n:30,prompt:`¿Cuándo nace la Comunitat Valenciana?`,options:[`La Comunitat Valenciana nace en 1982 cuando se aprueba su Estatuto de Autonomía.`,`La Comunitat Valenciana nace en 1978 cuando se aprueba su Estatuto de Autonomía.`,`La Comunitat Valenciana nace en 1978 cuando se aprueba la Constitución Española.`],answer:`A`,explanation:`La Comunitat Valenciana se constituye como comunidad autónoma con la aprobación de su Estatuto de Autonomía mediante Ley Orgánica 5/1982, de 1 de julio.`,law:`Ley Orgánica 5/1982, de 1 de julio, Estatuto de Autonomía de la Comunitat Valenciana`,article:`Artículo 1`,url:`https://www.boe.es/eli/es/lo/1982/07/01/5/con`}
+];
+
+let modality = 'leve'; // 'leve' | 'moderado'
+let currentQuestions = [];
+let answers = {};
+let currentPage = 0;
+const pageSize = 10;
+let timerSeconds = 90 * 60;
+let timerInterval = null;
+let timerRunning = false;
+let finished = false;
+
+const $ = (id) => document.getElementById(id);
+const letters = ['A','B','C','D'];
+
+function esc(value){return String(value ?? '').replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
+
+function getQuestionsForModality(mod) {
+  if (mod === 'moderado') return allQuestions.filter(q => q.n <= 20);
+  return allQuestions.slice(); // leve: 30
+}
+
+function getOfficialTime(mod) {
+  return mod === 'moderado' ? 75 * 60 : 90 * 60;
+}
+
+function updateModalityUI() {
+  const isLeve = modality === 'leve';
+  $('btnLeve').classList.toggle('active', isLeve);
+  $('btnModerado').classList.toggle('active', !isLeve);
+  const total = currentQuestions.length;
+  $('modalityPill').textContent = isLeve
+    ? `Modalidad: Límite o Leve · ${total} preguntas`
+    : `Modalidad: Moderado · ${total} preguntas`;
+  $('timePill').textContent = isLeve
+    ? `Tiempo oficial: 90 minutos`
+    : `Tiempo oficial: 75 minutos`;
+  $('totalPill').textContent = `Preguntas evaluables: ${total}`;
+  $('timerOfficialLabel').textContent = isLeve
+    ? `Duración indicada en el examen oficial: 90 minutos`
+    : `Duración indicada en el examen oficial: 75 minutos`;
+}
+
+function setModality(mod) {
+  modality = mod;
+  currentQuestions = getQuestionsForModality(mod);
+  answers = {};
+  currentPage = 0;
+  finished = false;
+  resetTimer();
+  updateModalityUI();
+  render();
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function linkFor(q){
+  if(!q.url) return '';
+  return `<a href="${esc(q.url)}" target="_blank" rel="noopener">Consultar texto normativo ↗</a>`;
+}
+
+function noteMarkup(q){
+  if(!q.note) return '';
+  return `<div class="note">${esc(q.note)}</div>`;
+}
+
+function feedbackMarkup(q, selected){
+  const isCorrect = selected === q.answer;
+  const label = isCorrect ? '¡Respuesta correcta!' : 'Respuesta incorrecta';
+  const lawPart = q.url
+    ? `<a class="law" href="${esc(q.url)}" target="_blank" rel="noopener">${esc(q.law)}</a>`
+    : `<span class="law">${esc(q.law)}</span>`;
+  return `<div class="feedback ${isCorrect?'good':'bad'}"><h3>${label} · La plantilla indica ${q.answer}</h3><p>${esc(q.explanation)}</p>${lawPart}<div class="article">${esc(q.article)}</div><p>${linkFor(q)}</p>${noteMarkup(q)}</div>`;
+}
+
+function renderQuestion(q){
+  const selected = answers[q.n] || '';
+  let opts = q.options.map((opt,i)=>{
+    const l=letters[i];
+    let cls='option';
+    if(selected===l) cls+=' selected';
+    if(selected && q.answer===l) cls+=' correct';
+    if(selected===l && selected!==q.answer) cls+=' incorrect';
+    return `<label class="${cls}" for="q${q.n}${l}"><input type="radio" name="q${q.n}" id="q${q.n}${l}" value="${l}" ${selected===l?'checked':''} ${finished?'disabled':''}><span class="letter">${l})</span><span>${esc(opt)}</span></label>`;
+  }).join('');
+  const feedback = selected ? feedbackMarkup(q,selected) : '';
+  return `<article class="panel question" id="question-${q.n}"><div class="qhead"><div class="qnum">${q.n}</div><div class="qbody"><h2>${esc(q.prompt)}</h2><div class="options">${opts}</div>${feedback}</div></div></article>`;
+}
+
+function counts(){
+  const total = currentQuestions.length;
+  const done = Object.keys(answers).length;
+  const correct = currentQuestions.filter(q => answers[q.n] === q.answer).length;
+  const wrong = done - correct;
+  const pending = total - done;
+  return {done,correct,wrong,pending,total,accuracy:done?Math.round(correct/done*100)+'%':'—'};
+}
+
+function renderStats(){
+  const c=counts();
+  $('statAnswered').textContent=c.done;
+  $('statCorrect').textContent=c.correct;
+  $('statWrong').textContent=c.wrong;
+  $('statPending').textContent=c.pending;
+  $('accuracy').textContent=c.accuracy;
+  $('answeredLabel').textContent=`${c.done} de ${c.total} respondidas`;
+  $('progress').style.width=(c.total ? (c.done/c.total*100) : 0)+'%';
+}
+
+function renderPages(){
+  const pages=Math.ceil(currentQuestions.length/pageSize);
+  $('pageButtons').innerHTML=Array.from({length:pages},(_,i)=>`<button class="pagebtn ${i===currentPage?'active':''}" type="button" data-page="${i}" aria-label="Ir a la página ${i+1}">${i+1}</button>`).join('');
+  $('pageButtons').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>goPage(Number(b.dataset.page))));
+}
+
+function render(){
+  const totalPages = Math.ceil(currentQuestions.length / pageSize);
+  if (currentPage >= totalPages) currentPage = Math.max(0, totalPages - 1);
+  const start=currentPage*pageSize;
+  const end=Math.min(start+pageSize,currentQuestions.length);
+  $('pageTitle').textContent=`Página ${currentPage+1} de ${totalPages} · Preguntas ${start+1}–${end}`;
+  $('questionList').innerHTML=currentQuestions.slice(start,end).map(renderQuestion).join('');
+  $('questionList').querySelectorAll('input[type=radio]').forEach(input=>input.addEventListener('change',()=>{
+    if(finished) return;
+    const qn=Number(input.name.slice(1));
+    answers[qn]=input.value;
+    render();renderStats();
+    const target=$(`question-${qn}`); if(target) target.scrollIntoView({block:'nearest',behavior:'smooth'});
+  }));
+  $('prevBtn').disabled=currentPage===0;
+  $('nextBtn').disabled=currentPage===totalPages-1;
+  renderPages();renderStats();
+  if(finished) $('nextBtn').disabled=true;
+}
+
+function goPage(page){
+  const totalPages = Math.ceil(currentQuestions.length / pageSize);
+  currentPage=Math.max(0,Math.min(page,totalPages-1));
+  $('summary').classList.remove('show');
+  render();window.scrollTo({top:0,behavior:'smooth'});
+}
+
+function finishTest(){
+  finished=true;
+  if(timerInterval){clearInterval(timerInterval);timerInterval=null;timerRunning=false;}
+  render();
+  const c=counts();
+  const pct=Math.round(c.correct/c.total*100);
+  const missing=currentQuestions.filter(q=>!answers[q.n]).map(q=>q.n);
+  $('summary').innerHTML=`<h2>Resultado del examen</h2><div class="result-big">${c.correct} / ${c.total}</div><p>Has respondido correctamente ${c.correct} de las ${c.total} preguntas (${pct}%). ${c.pending?`Te han quedado ${c.pending} sin responder.`:'Has contestado todas las preguntas.'}</p><div class="result-grid"><div class="result-box"><strong>${c.correct}</strong><span>Correctas</span></div><div class="result-box"><strong>${c.wrong}</strong><span>Incorrectas</span></div><div class="result-box"><strong>${c.pending}</strong><span>En blanco</span></div><div class="result-box"><strong>${c.total}</strong><span>Totales</span></div></div>${missing.length?`<p><strong>Sin responder:</strong> ${missing.join(', ')}.</p>`:''}<p class="small">Resultado de práctica calculado sin penalización por errores. No equivale necesariamente al sistema oficial de calificación.</p><div class="navgroup"><button class="btn" id="reviewBtn" type="button">Revisar preguntas</button><button class="btn primary" id="restartBtn" type="button">Repetir el test</button></div>`;
+  $('summary').classList.add('show');
+  $('reviewBtn').addEventListener('click',()=>{finished=false;render();$('summary').classList.remove('show');window.scrollTo({top:0,behavior:'smooth'});});
+  $('restartBtn').addEventListener('click',()=>{Object.keys(answers).forEach(k=>delete answers[k]);finished=false;currentPage=0;resetTimer();$('summary').classList.remove('show');render();window.scrollTo({top:0,behavior:'smooth'});});
+  $('summary').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+function formatTime(seconds){const m=Math.floor(seconds/60),s=seconds%60;return `${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;}
+function updateTimer(){
+  $('timer').textContent=formatTime(timerSeconds);
+  if(timerSeconds===0){
+    $('timerStatus').textContent='Tiempo agotado. Puedes finalizar el test o revisar las preguntas.';
+    if(timerInterval){clearInterval(timerInterval);timerInterval=null;}
+    timerRunning=false;$('timerStart').textContent='Iniciar';
+  }
+}
+function timerStart(){
+  if(timerRunning||timerSeconds===0) return;
+  timerRunning=true;$('timerStart').textContent='Pausar';$('timerStatus').textContent='Cronómetro en marcha.';
+  timerInterval=setInterval(()=>{if(!timerRunning)return;timerSeconds=Math.max(0,timerSeconds-1);updateTimer();if(timerSeconds===0){timerRunning=false;$('timerStart').textContent='Iniciar';}},1000);
+}
+function resetTimer(){
+  if(timerInterval){clearInterval(timerInterval);timerInterval=null;}
+  timerRunning=false;
+  timerSeconds=getOfficialTime(modality);
+  $('timerStart').textContent='Iniciar';
+  $('timerStatus').textContent='El cronómetro es opcional; empieza cuando estés preparado.';
+  updateTimer();
+}
+
+$('prevBtn').addEventListener('click',()=>goPage(currentPage-1));
+$('nextBtn').addEventListener('click',()=>goPage(currentPage+1));
+$('finishBtn').addEventListener('click',finishTest);
+$('timerStart').addEventListener('click',()=>{if(timerRunning){timerRunning=false;$('timerStart').textContent='Continuar';$('timerStatus').textContent='Cronómetro pausado.';}else{timerStart();}});
+$('timerReset').addEventListener('click',resetTimer);
+$('btnLeve').addEventListener('click',()=>setModality('leve'));
+$('btnModerado').addEventListener('click',()=>setModality('moderado'));
+
+// Inicialización
+currentQuestions = getQuestionsForModality(modality);
+updateModalityUI();
+resetTimer();
+render();
+</script>
+</body>
+</html>
