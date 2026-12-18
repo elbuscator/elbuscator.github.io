@@ -174,12 +174,10 @@
     .section-kicker { margin: 0 0 8px; color: var(--blue); font-size: .76rem; font-weight: 850; letter-spacing: .13em; text-transform: uppercase; }
     h2 { margin: 0; color: var(--ink); font-size: clamp(1.8rem, 3vw, 2.45rem); line-height: 1.15; letter-spacing: -.045em; }
     .section-description { max-width: 560px; margin: 10px 0 0; color: var(--muted); }
-    .date-note { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; color: #506078; background: #fff; font-size: .78rem; font-weight: 700; white-space: nowrap; }
-    .date-note svg { width: 15px; height: 15px; }
 
     .table-shell { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; box-shadow: 0 12px 35px rgba(20,35,62,.045); }
     .table-scroll { overflow-x: auto; }
-    table { width: 100%; min-width: 930px; border-collapse: collapse; text-align: left; }
+    table { width: 100%; min-width: 800px; border-collapse: collapse; text-align: left; }
     thead { background: #f7f9fd; }
     th { padding: 17px 18px; color: #68778d; font-size: .72rem; font-weight: 850; letter-spacing: .075em; text-transform: uppercase; white-space: nowrap; }
     td { padding: 19px 18px; border-top: 1px solid #edf0f5; color: #40506a; font-size: .88rem; vertical-align: middle; }
@@ -194,10 +192,6 @@
     .places { color: #263650; font-weight: 800; white-space: nowrap; }
     .breakdown { min-width: 205px; }
     .highlight { color: #694ab8; font-weight: 800; }
-    .status { display: inline-flex; align-items: center; gap: 7px; padding: 7px 10px; border-radius: 999px; font-size: .75rem; font-weight: 800; line-height: 1.25; }
-    .status::before { content: ""; width: 7px; height: 7px; flex: 0 0 auto; border-radius: 50%; background: currentColor; }
-    .status-progress { color: #9a620e; background: var(--amber-soft); }
-    .status-done { color: #14816f; background: var(--teal-soft); }
     .table-foot { display: flex; align-items: center; gap: 9px; padding: 15px 19px; border-top: 1px solid var(--line); color: #77859a; font-size: .78rem; }
     .table-foot svg { width: 16px; height: 16px; flex: 0 0 auto; color: #8290a4; }
 
@@ -252,70 +246,6 @@
     .exam-card:hover .exam-action svg { transform: translateX(4px); }
     .coming-soon { display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border-radius: 7px; color: #77859a; background: #f2f4f8; font-size: .68rem; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
 
-    .community {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      margin-top: 82px;
-      padding: 31px 34px;
-      overflow: hidden;
-      border-radius: 22px;
-      color: #fff;
-      background: linear-gradient(115deg, #172b4c, #25477a);
-      box-shadow: 0 18px 40px rgba(19,43,78,.15);
-    }
-    .community-copy { display: flex; align-items: center; gap: 17px; }
-    .facebook-mark { display: grid; place-items: center; width: 52px; height: 52px; flex: 0 0 auto; border: 1px solid rgba(255,255,255,.18); border-radius: 16px; color: #fff; background: rgba(255,255,255,.1); }
-    .facebook-mark svg { width: 25px; height: 25px; }
-    .community h2 { color: #fff; font-size: 1.32rem; letter-spacing: -.025em; }
-    .community p { margin: 5px 0 0; color: rgba(239,244,255,.72); font-size: .88rem; }
-    .community .button { flex: 0 0 auto; color: #13213b; background: #fff; }
-
-    .coffee-support {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      margin-top: 24px;
-      padding: 25px 30px;
-      border: 1px solid #f0dfc7;
-      border-radius: 20px;
-      background: linear-gradient(110deg, #fffaf1, #fff4e4);
-    }
-    .coffee-copy { display: flex; align-items: center; gap: 16px; }
-    .coffee-icon {
-      display: grid;
-      place-items: center;
-      width: 50px;
-      height: 50px;
-      flex: 0 0 auto;
-      border-radius: 15px;
-      color: #87552d;
-      background: #f5e5ce;
-    }
-    .coffee-icon svg { width: 25px; height: 25px; }
-    .coffee-support h2 { margin: 0; color: #49321f; font-size: 1.18rem; letter-spacing: -.025em; }
-    .coffee-support p { margin: 5px 0 0; color: #806b56; font-size: .88rem; }
-    .coffee-button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      min-height: 46px;
-      flex: 0 0 auto;
-      padding: 0 18px;
-      border-radius: 12px;
-      color: #fff;
-      background: #81512e;
-      font-size: .88rem;
-      font-weight: 800;
-      text-decoration: none;
-      transition: transform .2s ease, background .2s ease;
-    }
-    .coffee-button:hover { transform: translateY(-2px); background: #684023; }
-    .coffee-button svg { width: 17px; height: 17px; }
-
     footer { padding: 28px 0 35px; color: #8894a6; font-size: .78rem; }
     .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 15px; border-top: 1px solid #e3e8f0; padding-top: 22px; }
     .footer-link { color: #53637a; font-weight: 700; text-decoration: none; }
@@ -368,20 +298,13 @@
       .summary-value { font-size: 1.35rem; }
       .section { padding-top: 60px; }
       .section-heading { display: block; }
-      .date-note { margin-top: 16px; }
       .table-shell { border-radius: 16px; }
       .table-scroll { overflow-x: auto; }
-      table { min-width: 900px; }
+      table { min-width: 760px; }
       th, td { padding: 15px 14px; }
       .practice-section { padding-top: 64px; }
       .practice-grid { grid-template-columns: 1fr; gap: 12px; }
       .exam-card { min-height: 205px; }
-      .coffee-support { display: block; margin-top: 18px; padding: 22px 20px; }
-      .coffee-copy { align-items: flex-start; }
-      .coffee-button { width: 100%; margin-top: 19px; }
-      .community { display: block; margin-top: 62px; padding: 24px 21px; }
-      .community-copy { align-items: flex-start; }
-      .community .button { width: 100%; margin-top: 22px; }
       .footer-inner { align-items: flex-start; flex-direction: column; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -416,9 +339,13 @@
               Grupo de Facebook
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.56c0-.93.26-1.56 1.59-1.56h1.7V3.14A22.2 22.2 0 0 0 14.31 3c-2.46 0-4.14 1.5-4.14 4.25V9.6H7.4v3.2h2.77V21h3.33Z"/></svg>
             </a>
+            <a class="button button-ghost" href="https://buymeacoffee.com/elbuscator" target="_blank" rel="noopener noreferrer">
+              Invítame a un café
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 8h12v8a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 4.5c0-1 1-1 1-2m4 2c0-1 1-1 1-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </a>
           </div>
         </div>
-        <div class="hero-stamp" aria-label="Cinco convocatorias recopiladas">
+        <div class="hero-stamp" aria-label="Seis convocatorias recopiladas">
           <div class="stamp-inner"><span class="stamp-number">06</span><span class="stamp-label">Convocatorias</span></div>
         </div>
       </div>
@@ -451,7 +378,6 @@
             <h2>Últimas convocatorias</h2>
             <p class="section-description">Consulta las plazas, los turnos de acceso y el estado de cada proceso selectivo. Cada convocatoria enlaza con su ficha en la sede electrónica de la Generalitat.</p>
           </div>
-          <span class="date-note"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg> Estado: diciembre de 2026</span>
         </div>
 
         <div class="table-shell">
@@ -463,7 +389,6 @@
                   <th scope="col">Tipo de acceso</th>
                   <th scope="col">Plazas totales</th>
                   <th scope="col">Desglose de plazas</th>
-                  <th scope="col">Estado (dic. 2026)</th>
                 </tr>
               </thead>
               <tbody>
@@ -472,49 +397,43 @@
                   <td><span class="access-tag">Turno libre ordinario (con cupos)</span></td>
                   <td><span class="places">400</span></td>
                   <td class="breakdown">368 General / <span class="highlight">22 Div. funcional</span> / <strong>10 Enf. mental</strong></td>
-                  <td><span class="status status-progress">En curso · Plantilla provisional</span></td>
                 </tr>
                 <tr>
                   <td><a class="call-link" href="https://sede.gva.es/es/detall-ocupacio-publica?id_emp=110256&amp;id_info=info_basica" target="_blank" rel="noopener noreferrer">Convocatoria 81/26 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><span class="subline">OEP 2026</span></td>
                   <td><span class="access-tag intellectual">Exclusiva div. funcional intelectual</span></td>
                   <td><span class="places">Específico</span></td>
                   <td class="breakdown">100% Discapacidad intelectual (≥ 33%)</td>
-                  <td><span class="status status-progress">En curso · Plantilla de respuestas</span></td>
                 </tr>
                 <tr>
                   <td><a class="call-link" href="https://sede.gva.es/es/detall-ocupacio-publica?id_emp=104140&amp;id_etapa=10" target="_blank" rel="noopener noreferrer">Convocatoria 79/25 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><span class="subline">OEP 2025</span></td>
                   <td><span class="access-tag intellectual">Exclusiva div. funcional intelectual</span></td>
                   <td><span class="places">15</span></td>
                   <td class="breakdown">100% Discapacidad intelectual (≥ 33%)</td>
-                  <td><span class="status status-done">Lista definitiva de aprobados</span></td>
                 </tr>
                 <tr>
                   <td><a class="call-link" href="https://sede.gva.es/es/detall-ocupacio-publica?id_emp=98203&amp;id_info=info_basica" target="_blank" rel="noopener noreferrer">Convocatoria 35/24 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><span class="subline">OEP 2024</span></td>
                   <td><span class="access-tag intellectual">Exclusiva div. funcional intelectual</span></td>
                   <td><span class="places">35</span></td>
                   <td class="breakdown">100% Discapacidad intelectual (≥ 33%)</td>
-                  <td><span class="status status-done">Finalizada · Toma de posesión</span></td>
                 </tr>
                 <tr>
                   <td><a class="call-link" href="https://sede.gva.es/es/detall-ocupacio-publica?id_emp=93057&amp;id_etapa=10" target="_blank" rel="noopener noreferrer">Convocatoria 16/23 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="subline">OEP 2023</span></td>
                   <td><span class="access-tag">Oposición libre</span></td>
                   <td><span class="places">21</span></td>
                   <td class="breakdown">18 General / <span class="highlight">1 Div. funcional</span> / <strong>2 Enf. mental</strong></td>
-                  <td><span class="status status-done">Finalizada · Toma de posesión en 2025</span></td>
                 </tr>
                 <tr>
                   <td><a class="call-link" href="https://sede.gva.es/es/detall-ocupacio-publica?id_emp=87532" target="_blank" rel="noopener noreferrer">Convocatoria 173/21 <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h6v6m-1-5-9 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></a><span class="subline">Estabilización</span></td>
                   <td><span class="access-tag">Concurso-oposición (con cupos)</span></td>
                   <td><span class="places">102</span></td>
                   <td class="breakdown">90 General / <span class="highlight">8 Div. funcional</span> / <strong>4 Enf. mental</strong></td>
-                  <td><span class="status status-done">Finalizada</span></td>
                 </tr>
               </tbody>
             </table>
           </div>
           <div class="table-foot">
             <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 11v5m0-8h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-            Los datos y estados se muestran como referencia a diciembre de 2026. Para consultar novedades o documentos, accede a la ficha oficial de cada convocatoria.
+            Los datos se muestran como referencia. Para consultar novedades o documentos, accede a la ficha oficial de cada convocatoria.
           </div>
         </div>
       </section>
@@ -528,11 +447,6 @@
           </div>
         </div>
 
-        <div class="practice-banner">
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 14.8 8.7 21 9.6l-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span><strong>Próximamente:</strong> cada tarjeta tendrá su examen, preguntas de práctica y, cuando estén disponibles, las respuestas correctas.</span>
-        </div>
-
         <div class="practice-grid">
           <a class="exam-card" href="examenes/convocatoria-80-26.html" data-pending="Convocatoria 80/26">
             <div class="exam-top"><span class="exam-year">OEP 2026</span><span class="exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 3.8h7l4 4V20a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4.8a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 4v4h4M9 13h6m-6 3.5h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span></div>
@@ -541,11 +455,11 @@
             <div class="exam-bottom"><span class="coming-soon">En preparación</span><span class="exam-action">Ver examen <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
           </a>
 
-          <a class="exam-card" href="examenes/convocatoria-81-26.html">
+          <a class="exam-card" href="examenes/convocatoria-81-26.html" data-pending="Convocatoria 81/26">
             <div class="exam-top"><span class="exam-year">OEP 2026</span><span class="exam-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 3.8h7l4 4V20a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4.8a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 4v4h4M9 13h6m-6 3.5h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span></div>
             <h3>Convocatoria 81/26</h3>
             <p>Div. funcional intelectual</p>
-            <div class="exam-bottom"><span class="coming-soon">Disponible</span><span class="exam-action">Ver examen <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+            <div class="exam-bottom"><span class="coming-soon">En preparación</span><span class="exam-action">Ver examen <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
           </a>
 
           <a class="exam-card" href="examenes/convocatoria-79-25.html">
@@ -577,30 +491,6 @@
           </a>
         </div>
       </section>
-
-      <section class="coffee-support" aria-labelledby="coffee-title">
-        <div class="coffee-copy">
-          <span class="coffee-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M5 8h12v8a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4V8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 4.5c0-1 1-1 1-2m4 2c0-1 1-1 1-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          </span>
-          <div>
-            <h2 id="coffee-title">¿Te está resultando útil este proyecto?</h2>
-            <p>Puedes apoyar su desarrollo invitándome a un café. ¡Cualquier ayuda es bienvenida y muy agradecida!</p>
-          </div>
-        </div>
-        <a class="coffee-button" href="https://buymeacoffee.com/elbuscator" target="_blank" rel="noopener noreferrer">
-          Invítame a un café
-          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-      </section>
-
-      <section class="community" aria-labelledby="community-title">
-        <div class="community-copy">
-          <span class="facebook-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8.2h2.76l.41-3.2H13.5V7.56c0-.93.26-1.56 1.59-1.56h1.7V3.14A22.2 22.2 0 0 0 14.31 3c-2.46 0-4.14 1.5-4.14 4.25V9.6H7.4v3.2h2.77V21h3.33Z"/></svg></span>
-          <div><h2 id="community-title">Comparte dudas y mantente al día</h2><p>Únete al grupo de Facebook de Subalternos GVA.</p></div>
-        </div>
-        <a class="button" href="https://www.facebook.com/groups/subalternosgva" target="_blank" rel="noopener noreferrer">Ir al grupo de Facebook <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-      </section>
     </div>
   </main>
 
@@ -614,8 +504,6 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
-    // Las rutas de cada tarjeta apuntan a las futuras páginas de exámenes.
-    // Cuando se publiquen los materiales, crea esos HTML en la carpeta "examenes".
     const toast = document.getElementById('toast');
     let toastTimer;
     document.querySelectorAll('.exam-card[data-pending]').forEach((card) => {
